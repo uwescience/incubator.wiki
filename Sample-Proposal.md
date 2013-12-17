@@ -1,4 +1,4 @@
-## Contact Information
+## Contact Information:
 
 Yosemite Sam, professor of Genome Sciences, PoDunk State University.
 
@@ -15,7 +15,7 @@ scores, a curated gene annotation indicating the locations of protein-coding
 regions, as well as a collection of experimental data sets. The total set of
 features is roughly 65. 
 
-## About the Data :
+## About the Data:
 
 Much of the data is publicly available in the UCSC Genome Browser Database
 (GBD). Information based on gene models (i.e. distance to exon/intron
