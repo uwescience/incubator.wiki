@@ -65,7 +65,7 @@ description of our success stories.
 
 Do you have interesting data challenges?  A good first step is to setup an
 initial consultation by [contacting us](mailto:info@escience.washington.edu).
-Include the phrase \"incubator\" in the subject line.
+Include the phrase "incubator" in the subject line.
 
 After an initial meeting, you can submit a short proposal to the [eScience
 institute](mailto:info@escience.washington.edu). A proposal should contain the
