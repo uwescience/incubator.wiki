@@ -94,9 +94,3 @@ ideal proposal has both scientic merit and technical (data science) merit.
 
 Note that seed grants are available for short-term projects.  Contact us for
 more details.
-
-## Who we are
-
-* [Bill Howe](http://homes.cs.washington.edu/~billhowe/)
-* [Dan Halperin](http://homes.cs.washington.edu/~dhalperi/)
-* [Andrew Whitaker](http://homes.cs.washington.edu/~whitaker)
