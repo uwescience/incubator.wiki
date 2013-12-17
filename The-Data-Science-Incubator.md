@@ -1,4 +1,3 @@
-
 Increasingly, science is a data-driven endeavor.  The goal of the Data Science
 Incubator is to bring together data scientists with domain scientists to
 advance the state of the art in science.  We leverage state 
@@ -9,7 +8,7 @@ help researchers make sense of scientific data.
 The Data Science Incubator works on the principle of direct collaboration.
 During the lifetime of the project, researchers will directly engage with our
 team of data scientists, either in our office (currently, Sieg 326) or at
-another location.  We have found this style of \"hands-on-keyboards\"
+another location.  We have found this style of "hands-on-keyboards"
 collaboration to be invaluable, as it facillitates rapid knowledge transfer
 between domain scientists and data scientists.
 
