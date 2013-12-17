@@ -24,10 +24,8 @@ the following types of challanges:
   scalable data platforms such as Map/Reduce, parallel databases such as Myria,
   and graph-processing platforms such as GraphLab.
 
-* **Automating data management tasks**: Scientists spend too much time
-  \"futzing\"  with data: converting between file formats, cleaning data,
-  down-sampling, etc.  Through systems like
-  [SqlShare](https://sqlshare.escience.washington.edu), we aim to  simplify
+* **Automating data management tasks**: Scientists spend too much time "futzing" with data.  This includes converting between file formats, cleaning data, down-sampling, etc. Through systems like 
+  [SqlShare](https://sqlshare.escience.washington.edu), we aim to simplify
   these data manipulation tasks so scientists can focus on the task of doing
   science. 
 
@@ -48,13 +46,13 @@ there are a set of principles that we strive to apply in most settings.
   Whenever possible, we publish datasets through platforms like
   [Myria](http://myria-web.appspot.com/editor) to allow other researchers to
   access data remotely.  We provide tools and training around these tools to
-  help foster these practices throughout the community.
+  help foster best practices throughout the community.
 
 **Collaboration** is a major component of scientific research, and we strive to
   facillitate these interactions.  We place an emphasis on making all of our
   work available on the Web.
 
-We strive to structure our work according to **[agile
+We structure our work according to **[agile
 methodologies](http://agilemanifesto.org)**.  We favor short-term projects that
 produce immediate results.  For this reason, we prefer time-bounded projects
 that last between several weeks and several months.
