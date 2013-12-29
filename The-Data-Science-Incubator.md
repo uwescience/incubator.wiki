@@ -9,7 +9,7 @@ The members of the Data Science Incubator draw on a large body of expertise in
 databases, machine learning, visualization, and other fields.  We specialize in
 the following types of challenges:
 
-* **Scalable Data Analytics**: As data sizes continue to explode, parallel methods have become critical at every step. Scripts in Python and R are not natively parallel and are difficult to apply to datasets larger than main memory.  Our team can help triage your problem and adapt it for use with parallel data manipulation and machine learning platforms such as Hadoop/MapReduce, parallel SQL databases, GraphLab, and advanced research systems such as UW's own Myria.  We also design and implement new parallel algorithms for 
+* **Scalable Data Analytics**: As data sizes continue to explode, parallel methods have become critical at every step. Scripts in Python and R are not natively parallel and are difficult to apply to datasets larger than main memory.  Our team can help triage your problem and adapt it for use with parallel data manipulation and machine learning platforms such as Hadoop/MapReduce, parallel SQL databases, GraphLab, and advanced research systems such as UW's own Myria.  We also design and implement new parallel algorithms for large datasets.
 
 * **Data Management and Automation**: Our collaborators report spending 90% of their time "handling" data as opposed to analyzing data: data discovery, acquisition, file format conversions, cleaning, restructuring, loading, sharing, etc. Through systems like [SqlShare](https://sqlshare.escience.washington.edu), we aim to simplify or eliminate these data manipulation tasks and let researchers focus on the science.  
 
@@ -39,9 +39,16 @@ there are a set of principles that we strive to apply in most settings.
 We structure our work according to **[agile
 methodologies](http://agilemanifesto.org)**.  We favor short-term projects (three weeks to three months) with the potential for immediate impact.  
 
-Our team has a strong track record of building systems that get real use.  See
-[this page](http://escience.washington.edu/what-we-do/projects) for a
-description of our success stories.
+## Success Stories
+
+Our team has a strong track record of building systems that get real use.  Below are listed some of our previous collaborations.
+
+* Ginger's lab: Cruise telemetry dashboard for real-time analytics
+* Steven Roberts: Experiment to re-express bioinformatics workflows in pure SQL
+* Ginger's lab: Experiment to re-express flow cytometry workflows in pure SQL
+* Parallelization of the [InfoMap algorithm](http://mapequation.org) for graph-based community detection.
+* Barbara Mones and Stephen Spencer: Migrate animation rendering work to the cloud (this is an old one that I can talk about)
+* Studying [protein/protein interactions](https://github.com/uwescience/sqlshare/wiki/Interolog-queries-in-sql) with SQL.
 
 ## How to Get Started
 
