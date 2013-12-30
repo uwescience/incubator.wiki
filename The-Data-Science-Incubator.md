@@ -27,7 +27,8 @@ Our team has a strong track record of building systems that get real use.  Below
 
 * Cruise telemetry dashboard for real-time analytics ([Armbrust Lab](http://armbrustlab.ocean.washington.edu/))
 * Experiment to re-express bioinformatics workflows in pure SQL ([Roberts Lab](http://faculty.washington.edu/sr320/))
-* Migration of R scripts to a database ([Armbrust Lab](http://armbrustlab.ocean.washington.edu/)) (NON-PAYWALL LINK TO PAPER)
+* Migration of R scripts to database queries ([Armbrust Lab](http://armbrustlab.ocean.washington.edu/)) (NON-PAYWALL LINK TO "Relational Workflows" PAPER)
+* Interdisciplinary environmental data integration ([Armbrust Lab](http://armbrustlab.ocean.washington.edu/)) (NON-PAYWALL LINK TO SSDBM PAPER)
 * Parallelization of the [InfoMap algorithm](http://mapequation.org) for graph-based community detection. (with Martin Rosvall and Jevin West)
 * Migration of computationally intensive animation rendering tasks to the cloud (with Barbara Mones and Stephen Spencer in CSE)
 * Studying [protein/protein interactions](https://github.com/uwescience/sqlshare/wiki/Interolog-queries-in-sql) with SQL (Kimmen Sj&ouml;lander and Cyrus Afrasiabi at Berkeley).
