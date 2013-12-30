@@ -36,14 +36,14 @@ Our team has a strong track record of building systems that get real use.  Below
 ## How to Get Started
 
 Do you have interesting data challenges?  A good first step is to set up an
-initial consultation by [contacting us](mailto:info@escience.washington.edu).
+initial consultation by [contacting us](mailto:info@escience.washington.edu?subject=Data+Science+Incubator).
 Include the phrase "incubator" in the subject line.
 
 After an initial meeting, you can submit a short proposal to the [eScience
 Institute](mailto:info@escience.washington.edu). A proposal should contain the
 following information:
 
-* Contact information.
+* Your contact information.
 
 * Project summary / objective (1 page).
 
