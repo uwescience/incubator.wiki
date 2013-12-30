@@ -10,7 +10,7 @@ Each project will be different, but we emphasize projects in the following categ
 
 * **Scalable Analytics**: As data sizes continue to explode, parallel methods have become critical at every step. Scripts in Python and R are not natively parallel and are difficult to apply to datasets larger than main memory.  Our team can help triage your problem and adapt it for use with parallel data manipulation and machine learning platforms such as Hadoop/MapReduce, parallel SQL databases, GraphLab, and advanced research systems such as UW's own Myria.  We also design and implement new parallel algorithms for large datasets independent of existing platforms.
 
-* **Data Management and Automation**: Our collaborators report spending 90% of their time "handling" data as opposed to analyzing data: data discovery, acquisition, file format conversions, cleaning, restructuring, loading, sharing, etc. Technology from cloud providers and   [SqlShare](https://sqlshare.escience.washington.edu), we aim to simplify or eliminate these data manipulation tasks and let researchers focus on the science.  
+* **Data Management and Automation**: Our collaborators report spending 90% of their time "handling" data as opposed to analyzing data: data discovery, acquisition, file format conversions, cleaning, restructuring, loading, sharing, etc. Leveraging technology from cloud providers and   [SQLShare](https://sqlshare.escience.washington.edu), we aim to simplify or eliminate these data manipulation tasks and let researchers focus on the science.  
 
 * **Visualization**: We have experience building data-driven visualizations to
     help scientists make sense of data.  We focus on web-enabled, interactive visualizations
@@ -25,22 +25,22 @@ methodologies](http://agilemanifesto.org)**.  We favor short-term projects (thre
 
 Our team has a strong track record of building systems that get real use.  Below are listed some of our previous collaborations.
 
-* Cruise telemetry dashboard for real-time analytics ([Armbrust Lab](http://armbrustlab.ocean.washington.edu/))
+* Cruise telemetry dashboard for real-time analytics ([Armbrust Lab](http://armbrustlab.ocean.washington.edu/)): [Website](http://uwescience.github.io/seaflow-viz/km1314/)
 * Experiment to re-express bioinformatics workflows in pure SQL ([Roberts Lab](http://faculty.washington.edu/sr320/))
-* Migration of R scripts to database queries ([Armbrust Lab](http://armbrustlab.ocean.washington.edu/)) (NON-PAYWALL LINK TO "Relational Workflows" PAPER)
-* Interdisciplinary environmental data integration ([Armbrust Lab](http://armbrustlab.ocean.washington.edu/)) (NON-PAYWALL LINK TO SSDBM PAPER)
+* Migration of R scripts to database queries ([Armbrust Lab](http://armbrustlab.ocean.washington.edu/)): [Paper (PDF)](http://homes.cs.washington.edu/~dhalperi/pubs/CS_CiSESI-2012-10-0093.R1_Howe.pdf)
+* Interdisciplinary environmental data integration ([Armbrust Lab](http://armbrustlab.ocean.washington.edu/)): [Paper (PDF)](http://homes.cs.washington.edu/~dhalperi/pubs/halperin_2013_ssdbm_geomics_case_study.pdf)
 * Parallelization of the [InfoMap algorithm](http://mapequation.org) for graph-based community detection. (with Martin Rosvall and Jevin West)
 * Migration of computationally intensive animation rendering tasks to the cloud (with Barbara Mones and Stephen Spencer in CSE)
 * Studying [protein/protein interactions](https://github.com/uwescience/sqlshare/wiki/Interolog-queries-in-sql) with SQL (Kimmen Sj&ouml;lander and Cyrus Afrasiabi at Berkeley).
 
 ## How to Get Started
 
-Do you have interesting data challenges?  A good first step is to setup an
+Do you have interesting data challenges?  A good first step is to set up an
 initial consultation by [contacting us](mailto:info@escience.washington.edu).
 Include the phrase "incubator" in the subject line.
 
 After an initial meeting, you can submit a short proposal to the [eScience
-institute](mailto:info@escience.washington.edu). A proposal should contain the
+Institute](mailto:info@escience.washington.edu). A proposal should contain the
 following information:
 
 * Contact information.
