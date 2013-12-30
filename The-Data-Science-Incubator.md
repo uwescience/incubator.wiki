@@ -1,54 +1,36 @@
-The goal of the Data Science Incubator is to bring together data scientists and domain scientists to pursue short-term, collaborative, data-intensive and software-intensive projects with high potential for new discoveries.  Our team of data scientists provides expertise in state-of-the-art technology and methods in large-scale data manipulation and machine learning (e.g., [Hadoop](http://hadoop.apache.org),
+The goal of the Data Science Incubator is to enable new science by bringing together data scientists and domain scientists to work on short, intensive, collaborative, software-oriented projects.  Our team of data scientists provides expertise in state-of-the-art technology and methods in large-scale analytics (e.g., [Hadoop](http://hadoop.apache.org),
 [GraphLab](http://graphlab.org), [Myria](http://myria-web.appspot.com), [SciDB](http://www.scidb.org/)), visualization (e.g., [D3](http://d3js.org/), [Tableau](http://www.tableausoftware.com/)), and cloud computing (e.g., [Amazon Web Services](http://aws.amazon.com/), [Microsoft Azure](http://www.windowsazure.com/en-us/), and [Google Cloud Platform](https://cloud.google.com/)) to help researchers extract knowledge from large, complex, and noisy datasets.
 
-The Data Science Incubator works on the principle of direct collaboration in a shared physical space. During the lifetime of the project (typically three weeks to three months), each accepted project will send one or more researchers to join our team for 2-3 days a week to pursue their project. With multiple concurrent projects, this physical co-location helps ensure "cross-pollination" between disciplines.  The pilot program will operate out of the eScience space in Sieg 326, moving to a new Data Science Studio planned to open Fall 2014.   Incubator projects are not "for-hire" software jobs -- each project will be led by a representative of the applicant's team working under the support and guidance of the data scientists and the broader eScience community.
+### Overview
+To apply to the program, any faculty, research staff or student (typically, but not exclusively, at UW) can submit a short project proposal (details below) describing the science goals, the relevant datasets, and the expected technical challenges.  Each project will also identify one or more researchers willing to physically co-locate with our team for 2-3 days a week for the duration of the project (typically three weeks to three months).  We find that collaboration in a shared space is important for deeper technical engagement and provides opportunities for "cross-pollination" among multiple concurrent projects.  The pilot program will operate out of the eScience space in Sieg 326, moving to a new Data Science Studio planned to open Fall 2014.   Incubator projects are not "for-hire" software jobs -- each project will be led by the representatives of the applicant's team working in collaboration with the data scientists and the broader eScience community.
 
-## Example Incubator Projects
+### Project Scope and Desiderata
 
-The members of the Data Science Incubator draw on a large body of expertise in
-databases, machine learning, visualization, and other fields.  We specialize in
-the following types of challenges:
+Each project will be different, but we emphasize projects in the following categories:
 
-* **Scalable Data Analytics**: As data sizes continue to explode, parallel methods have become critical at every step. Scripts in Python and R are not natively parallel and are difficult to apply to datasets larger than main memory.  Our team can help triage your problem and adapt it for use with parallel data manipulation and machine learning platforms such as Hadoop/MapReduce, parallel SQL databases, GraphLab, and advanced research systems such as UW's own Myria.  We also design and implement new parallel algorithms for large datasets.
+* **Scalable Analytics**: As data sizes continue to explode, parallel methods have become critical at every step. Scripts in Python and R are not natively parallel and are difficult to apply to datasets larger than main memory.  Our team can help triage your problem and adapt it for use with parallel data manipulation and machine learning platforms such as Hadoop/MapReduce, parallel SQL databases, GraphLab, and advanced research systems such as UW's own Myria.  We also design and implement new parallel algorithms for large datasets independent of existing platforms.
 
-* **Data Management and Automation**: Our collaborators report spending 90% of their time "handling" data as opposed to analyzing data: data discovery, acquisition, file format conversions, cleaning, restructuring, loading, sharing, etc. Through systems like [SqlShare](https://sqlshare.escience.washington.edu), we aim to simplify or eliminate these data manipulation tasks and let researchers focus on the science.  
+* **Data Management and Automation**: Our collaborators report spending 90% of their time "handling" data as opposed to analyzing data: data discovery, acquisition, file format conversions, cleaning, restructuring, loading, sharing, etc. Technology from cloud providers and   [SqlShare](https://sqlshare.escience.washington.edu), we aim to simplify or eliminate these data manipulation tasks and let researchers focus on the science.  
 
 * **Visualization**: We have experience building data-driven visualizations to
     help scientists make sense of data.  We focus on web-enabled, interactive visualizations
     using platforms like [D3](http://d3js.org).
 
-## Principles
-
-The Data Science Incubator treats every client as a unique case.  Nevertheless,
-there are a set of principles that we strive to apply in most settings.
-
-**Reproducibility** is a major point of emphasis for our work.  Broadly
-  speaking, reproducibility means that other researchers should be able to
-  understand how a result was produced, and (if so desired) recreate a result.
-  We support reproducibility in several ways.  For example, we use
-  [GitHub](http://www.github.com) repositories for managing shared code bases.
-  Whenever possible, we publish datasets through platforms like
-  [Myria](http://myria-web.appspot.com/editor) to allow other researchers to
-  access data remotely.  We provide tools and training around these tools to
-  help foster best practices throughout the community.
-
-**Collaboration** is a major component of scientific research, and we strive to
-  facilitate these interactions.  We place an emphasis on making all of our
-  work available on the Web.
+* **Reproducibility and Open Science**: We can help you share your code, data, and results with collaborators and with the general public. We favor projects that emphasize open data and open source, allowing other researchers to recreate your results with minimal effort.  We advocate [alternative metrics](http://altmetrics.org/manifesto/) and can help you maximize recognition and credit for ensuring reproducibility and open access.  Suitable incubator projects may include organizing and uploading data into suitable public repositories, reviewing and publishing your code on [GitHub](http://www.github.com), identifying venues for publishing papers describing your data or code (they exist!), or migrating your application to a commercial cloud to improve access.
 
 We structure our work according to **[agile
-methodologies](http://agilemanifesto.org)**.  We favor short-term projects (three weeks to three months) with the potential for immediate impact.  
+methodologies](http://agilemanifesto.org)**.  We favor short-term projects (three weeks to three months) with the potential for significant science impact.  
 
 ## Success Stories
 
 Our team has a strong track record of building systems that get real use.  Below are listed some of our previous collaborations.
 
-* Ginger's lab: Cruise telemetry dashboard for real-time analytics
-* Steven Roberts: Experiment to re-express bioinformatics workflows in pure SQL
-* Ginger's lab: Experiment to re-express flow cytometry workflows in pure SQL
-* Parallelization of the [InfoMap algorithm](http://mapequation.org) for graph-based community detection.
-* Barbara Mones and Stephen Spencer: Migrate animation rendering work to the cloud (this is an old one that I can talk about)
-* Studying [protein/protein interactions](https://github.com/uwescience/sqlshare/wiki/Interolog-queries-in-sql) with SQL.
+* Cruise telemetry dashboard for real-time analytics ([Armbrust Lab](http://armbrustlab.ocean.washington.edu/))
+* Experiment to re-express bioinformatics workflows in pure SQL ([Roberts Lab](http://faculty.washington.edu/sr320/))
+* Migration of R scripts to a database ([Armbrust Lab](http://armbrustlab.ocean.washington.edu/)) (NON-PAYWALL LINK TO PAPER)
+* Parallelization of the [InfoMap algorithm](http://mapequation.org) for graph-based community detection. (with Martin Rosvall and Jevin West)
+* Migration of computationally intensive animation rendering tasks to the cloud (with Barbara Mones and Stephen Spencer in CSE)
+* Studying [protein/protein interactions](https://github.com/uwescience/sqlshare/wiki/Interolog-queries-in-sql) with SQL (Kimmen Sj&ouml;lander and Cyrus Afrasiabi at Berkeley).
 
 ## How to Get Started
 
