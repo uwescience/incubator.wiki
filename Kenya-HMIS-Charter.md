@@ -16,10 +16,11 @@ In the duration of the incubator, we want to be able to :
 
 # Deliverable Schedule
 
-April 30th : data in SQLShare
+April 21th : data in SQLShare
 
-May 24th : data quality assessed and documented
+May 12th : data quality assessed and documented
 
-June 7th : data question answered
+June 2th : white paper finished 
 
-June 14th : white paper finished 
+June 6th : data question answered
+
