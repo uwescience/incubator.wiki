@@ -22,15 +22,24 @@ In the duration of the incubator, we want to be able to :
 
 # Success criteria
 
-* We get a clear understanding of what should 
+* We are able to upload data from multiple reports in a single database 
+
+* We know data quality checks and tests that allow us to assess HMIS data quality
+
+* We have a clear understanding of data quality in Kenya HMIS, and its variation in time and space
+
+* We are able to provide an answer to a science question on the content of the HMIS data _will be updated_
+
+* We have a clear vision of the next steps for Kenya HMIS data valorization
+
+* We have a roadmap for generalization of the methods and tools developped
 
 # Deliverable Schedule
 
 April 21th : Data importation codes are available, and data is in SQLShare
 
-May 12th : data quality assessed and documented
+May 12th : A document describing data quality assessment and their performance methods is available, and some description it result of Kenya data is produced
 
-June 2th : white paper finished 
+June 2th : Roadmap for next questions is defined in document
 
-June 6th : data question answered
-
+June 6th : Poster with the results of data question is made
