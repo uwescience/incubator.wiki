@@ -12,7 +12,7 @@ In the duration of the incubator, we want to be able to :
 * Parse and import the data from Kenya HMIS excel files into a SQLShare format, and make all reports usable in a single framework.
 * Establish data quality assessment routines for the curated data, and provide estimates of the quality of actual data
 * Provide a first analysis on a given question that could not be answered with the data in untractable format (to be specified later).
-*Define a roadmap of further developments and refinements that should be envisaged to improve the data usage.
+* Define a roadmap of further developments and refinements that should be envisaged to improve the data usage.
 
 # Deliverable Schedule
 
