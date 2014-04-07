@@ -24,6 +24,6 @@ Over the course of the quarter, I aim to:
 
 ## Deliverable Schedule
 
-21 April: Database loaded.
-12 May: Entities resolved and first wave of query functions written.
-6 June: Poster summarizing market complete for presentation.
+* 21 April: Database loaded.
+* 12 May: Entities resolved and first wave of query functions written.
+* 6 June: Poster summarizing market complete for presentation.
