@@ -3,3 +3,4 @@
 * [[Call log analysis]]
 * [[Kenya HMIS]]
 * [[Repeating Earthquake Detection]]
+* [[Scalable Manifold Learning]]
