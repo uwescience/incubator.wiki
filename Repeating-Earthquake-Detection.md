@@ -15,15 +15,15 @@ We are experimenting with a clustering algorithm called [OPTICS](http://en.wikip
 At the moment, my scripts are still very preliminary. I'm working on building classes to handle all the data, trying to make things more modular, and documenting as I go. Initially, I hoped to translate scripts that Kate (et al.) had written, but I think our approach is different enough that it'll probably just be pieces of script rather than a direct translation. One of the biggest differences is that I'd like to take advantage of the object-oriented nature of Python, and that is not currently a part of the original MATLAB code. Given the preliminary nature of the code as it stands, it does not scale... yet! I plan to continue working on this project through the summer and into next year, until it's done.
 
 Short term goals:
-Continue organizing backbone of code with classes and methods that are fully documented
-Begin implementing algorithm that works with more than one day's worth of data
+* Continue organizing backbone of code with classes and methods that are fully documented
+* Begin implementing algorithm that works with more than one day's worth of data
 
 Long term goals:
-Noise detection (triggers often on noise, which takes up unnecessary computing time)
-Scaling of cross-correlation
-Online updating of OPTICS clustering
-Multi-station implementation
-Integration with network data (streaming data from seismometers, as well as access to cataloged events)
+* Noise detection (triggers often on noise, which takes up unnecessary computing time)
+* Scaling of cross-correlation
+* Online updating of OPTICS clustering
+* Multi-station implementation
+* Integration with network data (streaming data from seismometers, as well as access to cataloged events)
   
 
 ### Incubator Thoughts
