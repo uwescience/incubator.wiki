@@ -1,0 +1,5 @@
+* [[ASPASIA-Charter]]
+* [[Call-log-analysis-charter]]
+* [[Kenya-HMIS-Charter]]
+* [[Repeating-Earthquake-Detector-(REDPy)-Charter]]
+* [[Twitter-Vaccine-Sentiment-Charter]]
