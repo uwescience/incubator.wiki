@@ -24,4 +24,4 @@ whether these clusters can be linked to particular geographic areas at the state
 whether those areas have experienced outbreaks of vaccine-preventable disease since the original link between autism 
 and the MMR vaccine was published. We will test this hypothesis by combining Twitter data with the recently released 
 Project Tycho database, which provides incident case counts of each vaccine-preventable disease by week for each state 
-over the past 15 years
+over the past 15 years.
