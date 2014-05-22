@@ -2,5 +2,5 @@
 
 ## Project Links
 
-* [Charter]()
+* Charter
 * [Midterm report](Scalable-Manifold-Learning)
