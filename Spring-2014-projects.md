@@ -1,7 +1,12 @@
 * [Using social media data to identify geographic clustering of anti-vaccination sentiments](tvs)
+  - Benjamin Brooks, Abraham Flaxman, _Andrew Whitaker_
 * [ASPASIA: Adult Service Providers and Some Incidental Addenda](aspasia)
+  -Sam Henly, _Andrew Whitaker_
 * [Efficient Computation on Large Spatiotemporal Network Data](cla)
+  -Ian Kelley, Josh Blumenstock, _Andrew Whitaker_
 * [Analysis of Kenya's Routine Health Information System data](krhis)
+  - GreÌgoire Lurton, Abraham Flaxman, Assistant Professor, Emmanuela Gakidou, Kelsey Moore, Benjamin Brooks, _Dan Halperin_
 * [Scalable Manifold Learning for Large Astronomical Survey Data](sml)
-* [Automated Detection and Analysis of Repeating Earthquakes](reqs)
-
+  - Marina Meilǎ, _Jake Vanderplas_
+* [Automated Detection and Analysis of Repeating Earthquakes](reqs)  
+  - Alicia Hotovec-Ellis, Kate Allstadt, Jon Connolly, and John Vidale, _Jake Vanderplas_
