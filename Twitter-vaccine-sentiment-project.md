@@ -1,3 +1,5 @@
+## Overview
+
 There has been considerable attention given to the potential for search engine and social media data to provide real 
 time information regarding public health threats; this idea is well known in the context of influenza. Public opinion 
 concerning vaccination is of interest since the publication of a study in 1999 (now discredited) linking the measles, 
@@ -25,3 +27,8 @@ whether those areas have experienced outbreaks of vaccine-preventable disease si
 and the MMR vaccine was published. We will test this hypothesis by combining Twitter data with the recently released 
 Project Tycho database, which provides incident case counts of each vaccine-preventable disease by week for each state 
 over the past 15 years.
+
+## Project documents
+
+* [Charter](Twitter-Vaccine-Sentiment-Charter)
+* [Midterm report](Twitter-vaccine-sentiment)
