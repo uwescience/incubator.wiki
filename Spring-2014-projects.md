@@ -1,6 +1,6 @@
 * [Using social media data to identify geographic clustering of anti-vaccination sentiments](Twitter-vaccine-sentiment-project)
   - Benjamin Brooks, Abraham Flaxman, _Andrew Whitaker_
-* [ASPASIA: Adult Service Providers and Some Incidental Addenda](aspasia)
+* [ASPASIA: Adult Service Providers and Some Incidental Addenda](aspasia-project)
   - Sam Henly, _Andrew Whitaker_
 * [Efficient Computation on Large Spatiotemporal Network Data](cla)
   - Ian Kelley, Josh Blumenstock, _Andrew Whitaker_
