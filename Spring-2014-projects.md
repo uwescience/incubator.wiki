@@ -3,7 +3,7 @@
 * [ASPASIA: Adult Service Providers and Some Incidental Addenda](aspasia)
   - Sam Henly, _Andrew Whitaker_
 * [Efficient Computation on Large Spatiotemporal Network Data](cla)
-  -Ian Kelley, Josh Blumenstock, _Andrew Whitaker_
+  - Ian Kelley, Josh Blumenstock, _Andrew Whitaker_
 * [Analysis of Kenya's Routine Health Information System data](krhis)
   - GreÌgoire Lurton, Abraham Flaxman, Assistant Professor, Emmanuela Gakidou, Kelsey Moore, Benjamin Brooks, _Dan Halperin_
 * [Scalable Manifold Learning for Large Astronomical Survey Data](sml)
