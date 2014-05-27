@@ -8,13 +8,22 @@ The theoretical and hands-on expertise of the Data Scientists at the center has 
 In addition, the incubator has been a valuable avenue to learn more about other application domains through its shared Data Science theme and workspace co-location.  This has been very useful for gaining insight into how other researchers are approaching similar problems and the challenges they are encountering. 
 
 # Initial Results
-Thus far, the project has been in-line with expectations.  
+Thus far, the project has been in-line with expectations.  The core work in the project focuses around finding the best-fit computational software and infrastructures for different types of analysis on large spatiotemporal data, with specific emphasis on analyzing call detail records (CDRs).
 
-**Milestone 1**, which was concerned primarily with simple queries and implementing data-base like functionality on top of our CDR dataset was completed on time.  
+The following benchmarks and tests have been launched in the first half of the project.
 
-**Milestone 2** is concerned with expanding upon this basis to build more complex data manipulation pipelines.  There have been some challenges successfully completing Milestone 2, as the third-party software software infrastructure (Spark) we are using for this task is proving problematic.  
 
-Although this task is taking longer to complete than originally anticipated, it is very useful to have the support of the eScience researchers to help troubleshoot this task.
+| Algorithm          | MapReduce | Hive |
+|----------          | ---------- | ----- |
+| Tower On/Off Dates (GroupBY)   | 25m17s; 10m18s(w/Combiner)| 6m6s|
+| Tower Use (GroupBY)   | 18m | 10m32s|
+| Time Slots (GroupBY)   | pending | 17m44s|
+| MSSIDN total frequency (GroupBY)    | 19m29s; 10m13s (w/Combiner) | 5m |
+
+# Next steps
+Whereas the first half of the project was primarily concerned with relatively simple queries and implementing data-base like functionality on top of our CDR dataset, the second half is focused on building on this basis to build more complex data manipulation pipelines.
+
+So far, this has provided challenging, as some of the third-party software software infrastructure we are using for this task is proving problematic.  Although this stage is taking longer to complete than originally anticipated, it is very useful to have the support of the eScience researchers to help troubleshoot this task.
 
 # Summary:
 * I believe the project scoping was appropriate for this task.
