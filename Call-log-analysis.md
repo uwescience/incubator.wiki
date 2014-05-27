@@ -28,5 +28,7 @@ So far, this has proved challenging, as some of the third-party software softwar
 # Summary:
 * I believe the project scoping was appropriate for this task.
 * The expected Milestones and deliverables are still in-line with expectations
+
+# Feedback:
 * The process generally seems to work well, and is certainly useful for: (a) gaining external and expert help that is not available in my home department, and (b) being exposed to other research projects within other departments that are very similar in their data analysis/science goals
 * It might be useful to have (a) a short introduction to each project from the project participants (5 minute overview presentation).  Then, throughout the quarter, short status meetings that everyone can attend if they want.  Not really technical meetings (which could last a long time), but rather, short, 10 minute per-project "what challenges have we encountered, and what solutions we have found" update.  This would enable others to learn the processes of the different participants, the challenges they are facing, and the solutions that are coming out of the Data Incubator process.  This might inspire more "ah ha" moments and collaboration between the different participants, or, at the least, give us all a very short and ongoing insight into the research methods and challenges of other disciplines.
