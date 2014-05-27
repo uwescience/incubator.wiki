@@ -23,7 +23,7 @@ The following benchmarks and tests have been launched in the first half of the p
 # Next steps
 Whereas the first half of the project was primarily concerned with relatively simple queries and implementing data-base like functionality on top of our CDR dataset, the second half is focused on building on this basis to build more complex data manipulation pipelines.
 
-So far, this has provided challenging, as some of the third-party software software infrastructure we are using for this task is proving problematic.  Although this stage is taking longer to complete than originally anticipated, it is very useful to have the support of the eScience researchers to help troubleshoot this task.
+So far, this has proved challenging, as some of the third-party software software infrastructure we are using for this task is proving problematic.  Although this stage is taking longer to complete than originally anticipated, it is very useful to have the support of the eScience researchers to help troubleshoot this task.
 
 # Summary:
 * I believe the project scoping was appropriate for this task.
