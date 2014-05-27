@@ -1,6 +1,10 @@
-Midterm Report for eScience Data Incubator:
+## Midterm Report for eScience Data Incubator:
 
-The incubator has proved to be a useful mechanism for focusing and pushing development in my project.  Its emphasis on achievable results that can be leveraged as the basis for further (long-term) goals.  Specifically, both the theoretical and hands-on expertise of the Data Scientists at the eScience center has been a valuable resource for driving project goals and developing practical solutions.
+The Data Science Incubator has proved to be useful for focusing and pushing development in my Call Log Analysis project.  My project's goals during this time have been on achievable results that are both worthwhile in the short-term and also able to be leveraged as the basis for future research.  
+
+The theoretical and hands-on expertise of the Data Scientists at the center has been a valuable resource for driving project goals and developing practical solutions.
+
+In addition, the 
 
 
 Initial results of the project have been in-line with expectations, with Milestone 1 completed and progress towards completing Milestone 2.  
