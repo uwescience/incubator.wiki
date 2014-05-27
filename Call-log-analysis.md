@@ -1,34 +1,22 @@
 ## Midterm Report for eScience Data Incubator:
 
-The Data Science Incubator has proved to be useful for focusing and pushing development in my Call Log Analysis project.  My project's goals during this time have been on achievable results that are both worthwhile in the short-term and also able to be leveraged as the basis for future research.  
+# Overview
+The Data Science Incubator has proven to be useful for focusing and pushing development in my Call Log Analysis project.  My project's goals during this time have been on achieving results that are both worthwhile in the short-term and also able to be leveraged as the basis for future research.  
 
-The theoretical and hands-on expertise of the Data Scientists at the center has been a valuable resource for driving project goals and developing practical solutions.
+The theoretical and hands-on expertise of the Data Scientists at the center has been a valuable resource during this time period.  Both in terms of developing practical solutions for the problems I am encountering in my project, and also as helpful "idea sounding boards" for new directions.
 
-In addition, the 
+In addition, the incubator has been a valuable avenue to learn more about other application domains through its shared Data Science theme and workspace co-location.  This has been very useful for gaining insight into how other researchers are approaching similar problems and the challenges they are encountering. 
 
+# Initial Results
+Thus far, the project has been in-line with expectations.  
 
-Initial results of the project have been in-line with expectations, with Milestone 1 completed and progress towards completing Milestone 2.  
+**Milestone 1**, which was concerned primarily with simple queries and implementing data-base like functionality on top of our CDR dataset was completed on time.  
 
+**Milestone 2** is concerned with expanding upon this basis to build more complex data manipulation pipelines.  There have been some challenges successfully completing Milestone 2, as the third-party software software infrastructure (Spark) we are using for this task is proving problematic.  
 
- Milestone 1
+Although this task is taking longer to complete than originally anticipated, it is very useful to have the support of the eScience researchers to help troubleshoot this task.
 
-    Simulation new input data, using real data as basis, providing a larger data set for analysis and benchmarking.
-    Evaluate and benchmark simple GROUP BY queries (e.g., modal tower) using different middleware (e.g., Spark versus Map/Reduce)
-
-Milestone 2
-
-    Develop and deploy iterative calculations (e.g., PageRank, eigenvector centrality, and radius of gyration)
-    Evaluate and benchmark different infrastructure solutions
-
-
-
-1) A short description of initial results; 
-2) A list of two or three positive and negative things about the incubator experience so far.  
-
-Some items to consider:
-
-Have the goals of your project changed?  
-Are there preliminary results to share?  
-In hindsight, was the project scoped properly?
-Are you on track to produce deliverables by the end of the quarter?
-Is there anything about the process that could be improved?
+# Summary:
+* I believe the project scoping was appropriate for this task.
+* The expected Milestones and deliverables are still in-line with expectations
+* The process generally seems to work well, and is certainly useful for: (a) gaining external and expert help that is not available in my home department, and (b) being exposed to other research projects within other departments that are very similar in their data analysis/science goals
