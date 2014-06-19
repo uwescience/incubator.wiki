@@ -1,6 +1,6 @@
 * [[Aspasia final report]]
 * [[Twitter vaccine sentiment final report]]
 * [[Call log analysis final report]]
-* [[Kenya HMIS final report]]
+* [[Kenya Health Management Information System Final Report]]
 * [[Repeating Earthquake Detection final report]]
 * [[Scalable Manifold Learning final report]]
