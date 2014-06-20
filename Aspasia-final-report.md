@@ -2,4 +2,4 @@ The economics of prostitution markets in the United States remain poorly charact
 
 Today, most prostitution in the United States is organized through Internet media. Sex workers advertise on certain web sites; clients of sex workers discuss their experiences in forums and on Yelp-like review sites. Pursuant to our project aims, we are collecting the bulk of the data generated on these web platforms. Our immediate goal is to weave these data into a rich and real-time map of prostitution activity at the city level across the United States.
 
-![](https://github.com/uwescience/aspasia/blob/master/sample.png)
+![](http://imgur.com/zDaxSDP)
