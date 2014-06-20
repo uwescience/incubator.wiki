@@ -1,3 +1,5 @@
 The economics of prostitution markets in the United States remain poorly characterized because data from those markets are scare. Nevertheless, markets for sex are especially worthy of study, both because of the extent to which sex workers are targeted by policy interventions (typically, arrests) and because of the violence and abuse that are endemic in some parts of the market. ASPASIA aims to generate a comprehensive set of prostitution market data, then to use those data to examine the labor economics of sex workers with a special focus on policy.
 
 Today, most prostitution in the United States is organized through Internet media. Sex workers advertise on certain web sites; clients of sex workers discuss their experiences in forums and on Yelp-like review sites. Pursuant to our project aims, we are collecting the bulk of the data generated on these web platforms. Our immediate goal is to weave these data into a rich and real-time map of prostitution activity at the city level across the United States.
+
+![](https://github.com/uwescience/aspasia/blob/master/sample.png)
