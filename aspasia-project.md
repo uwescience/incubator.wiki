@@ -6,3 +6,4 @@ Most prostitution in the United States is organized through Internet media. This
 
 * [Charter](ASPASIA-Charter)
 * [Midterm report](Aspasia)
+* [Final report](Aspasia-final-report)
