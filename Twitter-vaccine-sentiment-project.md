@@ -32,3 +32,4 @@ over the past 15 years.
 
 * [Charter](Twitter-Vaccine-Sentiment-Charter)
 * [Midterm report](Twitter-vaccine-sentiment)
+* [Final report](Twitter-vaccine-sentiment-final-report)
