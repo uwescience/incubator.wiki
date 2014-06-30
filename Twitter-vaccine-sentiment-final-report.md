@@ -8,4 +8,4 @@ We are attempting to validate this hypothesis by comparing average sentiment obs
 
 Our goal is to produce an end product that will allow for continuous surveillance of social media discussion of vaccination and identify clusters of negative opinion that might predict outbreaks, thereby providing a tool for public health officials and policymakers to identify at-risk areas before outbreaks occur.
 
-* [Final presentation](Aspasia-final-report/brooks.pptx)
+* [Final presentation](sp14-presentations/brooks.pptx)
