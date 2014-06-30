@@ -26,3 +26,5 @@ Who cares? If you're successful, what difference will it make?
 - offer a more standardized way of detecting and clustering repeating earthquakes
 - facilitate research
 - closer monitoring of active seismic areas (e.g., volcanoes)
+
+* [Final report](sp14-presentations/hotovec-ellis.pptx)
