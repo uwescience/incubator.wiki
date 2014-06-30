@@ -9,3 +9,5 @@ The figure below is an early data product; each subplot illustrates the daily in
 ![](https://github.com/uwescience/aspasia/raw/master/sample.png)
 
 These series may be used to evaluate the effect of external events on markets for sex in cities. For example, officials frequently claim that the Superbowl results in a boom in sex work; these series may confirm or reject such claims. More importantly, we will use these series to evaluate whether anti-prostitution stings are effective in suppressing markets for sex.
+
+* [Final presentation](sp14-presentations/henly.pptx)
