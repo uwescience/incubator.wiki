@@ -26,3 +26,4 @@ tractable on large data.
 
 * Charter
 * [Midterm report](Scalable-Manifold-Learning)
+* [Final presentation](sp14-presentations/Meila.pdf)
