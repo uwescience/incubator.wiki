@@ -13,4 +13,4 @@ Our project aims at developing methods to allow processing of the low quality of
 
 * [Charter](Kenya-HMIS-Charter)
 * [Midterm report](Kenya-HMIS)
-* [Final presentation](Aspasia-final-report/lurton.pptx)
+* [Final presentation](sp14-presentations/lurton.pptx)
