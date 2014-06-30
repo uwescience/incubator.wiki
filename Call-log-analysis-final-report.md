@@ -1,1 +1,1 @@
-* * [Final presentation](sp14-presentations/Kelley.pptx)
+* [Final presentation](sp14-presentations/Kelley.pptx)
