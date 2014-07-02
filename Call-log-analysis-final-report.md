@@ -21,6 +21,16 @@ We ran these benchmarks across three services:
 * [Spark](http://spark.apache.org).  We implemented Python-based Spark routines for several of the benchmarks.
 * [Hive](https://hive.apache.org).  We implemented several of the benchmarks in the Hive dialect of SQL.
 
+The results are summarized in the following table:
+
+| Algorithm | Map Reduce | Spark| Hive | Perl |
+|---------- | ---------- | ----- | ----- | ---- |
+| Tower On/Off Dates   | 4min31sec; (10min10sec w/o combiner) |  5min11sec | 4min3sec |4hrs10min (1 core) |
+| Modal Tower + Center of Gravity  | (15min48sec w/o combiner) |34min (1/12) | 4min35sec (no COG, no pivot) ||
+| Tower Use by Day  |(8min28sec w/o combiner) | 4min23sec ||
+| Time Slots   |  8min54sec |  |  8min30sec ||
+| MSSIDN total frequency   | 4min59sec || 1min40sec ||
+
 ## Links
 
 * [Final presentation](sp14-presentations/Kelley.pptx)
