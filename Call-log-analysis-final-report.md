@@ -2,9 +2,9 @@
 
 Several ongoing projects at the iSchool's DataLab involve the analysis of very large and sparse graphs with spatial and temporal attributes. In particular, a set of related projects analyze call detail records (CDR), which contain data passively collected through the daily use of mobile phone networks. These data can provide rich information that can be used for explorations ranging from population mobility to the adoption and use and new products and services.
 
-However, due to the large size and quantity of the input files (i.e., millions of files representing several terabytes of data), it is difficult to efficiently manage the data storage and compute resources needed to effectively analyze these records. This project will explore computational paradigms for such spatiotemporal network data, looking into what form of infrastructure is a best-fit for the types of analysis that we have envisioned.
+However, due to the large size and quantity of the input files (i.e., millions of files representing several terabytes of data), it is difficult to efficiently manage the data storage and compute resources needed to effectively analyze these records. This project explores computational paradigms for such spatiotemporal network data, looking into what form of infrastructure is a best-fit for the types of analysis that we have envisioned.
 
-Our primary goal is to develop efficient methods and infrastructures for computing on these data and to benchmark these approaches against existing methods such as Hadoop, Hive, and Spark. Representative algorithms that we seek to develop include:
+Our primary goal is to develop efficient methods and infrastructures for computing on these data and to benchmark these approaches against existing methods such as Hadoop, Hive, and Spark. 
 
 ## Results
 
