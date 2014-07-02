@@ -6,7 +6,7 @@ Today, most prostitution in the United States is organized through Internet medi
 
 The figure below is an early data product; each subplot illustrates the daily intensity of advertising by sex workers in each of 24 metropolitan areas in the United States. 
 
-![](https://github.com/uwescience/aspasia/raw/master/sample.png)
+![](images/henly.png)
 
 These series may be used to evaluate the effect of external events on markets for sex in cities. For example, officials frequently claim that the Superbowl results in a boom in sex work; these series may confirm or reject such claims. More importantly, we will use these series to evaluate whether anti-prostitution stings are effective in suppressing markets for sex.
 
