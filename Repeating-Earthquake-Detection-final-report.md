@@ -1,5 +1,3 @@
-(still picking away; field work is kicking my ass...)
-
 !["Helicorder" plot of raw seismic data](https://raw.githubusercontent.com/ahotovec/Playpen/master/helicorder_t.png)
 
 _"Helicorder" plot of six hours of raw seismic data during the lead-up to a volcanic eruption. Each line is 15 minutes worth of data, and each blip is a potential repeating earthquake._
