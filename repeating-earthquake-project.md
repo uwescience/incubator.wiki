@@ -10,4 +10,4 @@ We seek to develop an automated system for detecting and cataloging repeating ea
 
 * [Charter](Repeating-Earthquake-Detector-(REDPy)-Charter)
 * [Midterm report](Repeating-Earthquake-Detection)
-* [Final report[(Repeating-Earthquake-Detection-final-report)
+* [Final report](Repeating-Earthquake-Detection-final-report)
