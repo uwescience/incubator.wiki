@@ -1,5 +1,5 @@
 ## Project Overview
-![Measles vaccination](https://github.com/uwescience/KenyaHMIS/raw/4a605746afa02ca682d090b0382fb4c64187afa6/MeaslesVacc.jpg)
+![Measles vaccination](images/MeaslesVacc.jpg)
 
 We work on a set of monthly reports from Kenya Health Management Information System, collected from 2008 to 2012 in Kenya. These reports are part of the Kenyan Health Information system, through which hospitals report on a regular basis on the main pathologies they had to treat, and the different activities they carried out. This dataset is has been collected as a very loosely standardized collection of excel files, which makes it difficult to process and analyse. As a result this routine data is very seldom used for policy making or health system management.
 
