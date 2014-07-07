@@ -1,4 +1,4 @@
-![](logistic_sentiment_vacc_rate.png)
+![](images/logistic_sentiment_vacc_rate.png)
 
 We are interested in using Twitter data as a means of monitoring general anti-vaccination sentiment in the United States. We hypothesize that opinions shared on Twitter regarding vaccination provide insights into where geographic clusters of anti-vaccination sentiment exist, and, consequently, where children are not immunized and outbreaks might be expected. 
 
