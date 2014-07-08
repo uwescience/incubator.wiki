@@ -27,7 +27,7 @@ We ran a representative set of benchmarks across a five node cluster in the iSch
 ![](images/Sparse2.png)
 * **PageRank** of the caller/callee graph
 
-We ran these benchmarks across three services:
+### We ran these benchmarks across three services:
 * [Hadoop Map/Reduce](http://hadoop.apache.org).  We implemented Java-based map and reduce routines for several of the above mentioned benchmarks.
 * [Spark](http://spark.apache.org).  We implemented Python-based Spark routines for several of the benchmarks.
 * [Hive](https://hive.apache.org).  We implemented several of the benchmarks in the Hive dialect of SQL.
