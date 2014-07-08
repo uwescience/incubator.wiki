@@ -1,3 +1,4 @@
+![](images/COG1.png)
 
 | Algorithm | Map Reduce | Spark| Hive | Perl |
 |---------- | ---------- | ----- | ----- | ---- |
