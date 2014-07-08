@@ -1,5 +1,3 @@
-![](images/COG1.png)
-
 | Algorithm | Map Reduce | Spark| Hive | Perl |
 |---------- | ---------- | ----- | ----- | ---- |
 | Tower On/Off Dates   | 4min31sec; (10min10sec w/o combiner) |  5min11sec | 4min3sec |4hrs10min (1 core) |
@@ -22,9 +20,10 @@ We ran a representative set of benchmarks across a five node cluster in the iSch
 
 * Tower On/Off dates: compute the first and last appearance of a given cell phone tower in the dataset.
 * Center of gravity: compute the "center of mass" for a given user.
+![](images/COG1.png)
 * Tower use day: compute the number of calls handled by a given tower per day.
 * Time slots: count of calls per user, day, hour.
-* Pagerank of the caller/callee graph
+* PageRank of the caller/callee graph
 
 We ran these benchmarks across three services:
 * [Hadoop Map/Reduce](http://hadoop.apache.org).  We implemented Java-based map and reduce routines for several of the above mentioned benchmarks.
