@@ -16,7 +16,9 @@ Our primary goal is to develop efficient methods and infrastructures for computi
 
 ## Results
 
-We ran a representative set of benchmarks across a five node cluster in the iSchool.  Each node has 132 GB of RAM and 32 virtual processors.  The input data was a year of call log data, containing several billion records, and 1-2 million unique phone numbers.  We evaluated the following benchmarks:
+A set of benchmarks were run across a five node cluster in the iSchool.  Each node had 132 GB of RAM and 32 virtual processors.  The input data was a year of call log data, containing several billion records, and 1-2 million unique phone numbers.  
+
+The following benchmarks were run to evaluate both the ease of using the different software systems (MapReduce, Spark, Hive, stand-alone-program), and their speed:
 
 * **Tower On/Off dates**: compute the first and last appearance of a given cell phone tower in the dataset.
 * **Center of gravity**: compute the "center of mass" for a given user.
@@ -27,7 +29,7 @@ We ran a representative set of benchmarks across a five node cluster in the iSch
 ![](images/Sparse2.png)
 * **PageRank** of the caller/callee graph
 
-### We ran these benchmarks across three services:
+### The benchmarks were run across three primary services:
 * [Hadoop Map/Reduce](http://hadoop.apache.org).  We implemented Java-based map and reduce routines for several of the above mentioned benchmarks.
 * [Spark](http://spark.apache.org).  We implemented Python-based Spark routines for several of the benchmarks.
 * [Hive](https://hive.apache.org).  We implemented several of the benchmarks in the Hive dialect of SQL.
