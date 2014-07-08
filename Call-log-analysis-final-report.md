@@ -18,14 +18,14 @@ Our primary goal is to develop efficient methods and infrastructures for computi
 
 We ran a representative set of benchmarks across a five node cluster in the iSchool.  Each node has 132 GB of RAM and 32 virtual processors.  The input data was a year of call log data, containing several billion records, and 1-2 million unique phone numbers.  We evaluated the following benchmarks:
 
-* Tower On/Off dates: compute the first and last appearance of a given cell phone tower in the dataset.
-* Center of gravity: compute the "center of mass" for a given user.
+* **Tower On/Off dates**: compute the first and last appearance of a given cell phone tower in the dataset.
+* **Center of gravity**: compute the "center of mass" for a given user.
 ![](images/COG1.png)
-* Tower use day: compute the number of calls handled by a given tower per day.
-* Time slots: count of calls per user, day, hour.
+* **Tower use day**: compute the number of calls handled by a given tower per day.
+* **Time slots**: count of calls per user, day, hour.
 ![](images/Sparse1.png)
 ![](images/Sparse2.png)
-* PageRank of the caller/callee graph
+* **PageRank** of the caller/callee graph
 
 We ran these benchmarks across three services:
 * [Hadoop Map/Reduce](http://hadoop.apache.org).  We implemented Java-based map and reduce routines for several of the above mentioned benchmarks.
