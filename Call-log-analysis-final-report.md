@@ -23,6 +23,8 @@ We ran a representative set of benchmarks across a five node cluster in the iSch
 ![](images/COG1.png)
 * Tower use day: compute the number of calls handled by a given tower per day.
 * Time slots: count of calls per user, day, hour.
+![](images/Sparse1.png)
+![](images/Sparse2.png)
 * PageRank of the caller/callee graph
 
 We ran these benchmarks across three services:
