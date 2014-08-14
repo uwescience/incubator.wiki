@@ -1,13 +1,13 @@
 ## Project Overview
 ![Measles vaccination](images/MeaslesVacc.png)
 
-We work on a set of monthly reports from Kenya Health Management Information System, collected from 2008 to 2012 in Kenya. These reports are part of the Kenyan Health Information system, through which hospitals report on a regular basis on the main pathologies they had to treat, and the different activities they carried out. This dataset is has been collected as a very loosely standardized collection of excel files, which makes it difficult to process and analyse. As a result this routine data is very seldom used for policy making or health system management.
+We work on a set of over 5000 monthly reports from Kenya Health Management Information System, collected from 2008 to 2012 in Kenya. These reports are part of the Kenyan Health Information system, through which hospitals report on a regular basis on the main pathologies they had to treat, and the different activities they carried out. This dataset has been collected in a diversity of excel files, which makes it difficult to process and analyse. As a result this routine data is seldom used for policy making or health system management.
 
-We think this data is an essential asset for the Kenyan health system, because it yields information about pathologies found in the population, nature of services provided by the health system, and outputs of these provided services. It is thus potentially very useful for health system managers, in order to track epidemiological evolutions in the population, assess quality of care in different regions of the country, or plan and implement programs to improve populations' health. 
+Our aim was to make this data easily usable for data analysis. We developed a series of methods to extract the data from Excel to Sql, using Excel files metatdata to cluster and classify the data. As a result, the data was readily available in Sql. We show here series showing Measles vaccination in Kenyan districts from 2008 to 2012. These series and other made available by the project are of primary interest for deciders and public health professional in Kenya.
 
-Additionally, collecting this data represents an important investment for the Kenya health system, for a very limited final use. This situation is archetypal to a lot of health data sets collected in developing countries, where data management skills are very limited.
+Our project used simple functions in Python, R and Sql. As such, the methods developped are easily replicable to other datasets of the same type. Also, usability of Excel metadata for clustering and quality assessment of the data is an interesting result on which data managers and analysts can build in a variety of situations.
 
-Our project aims at developing methods to allow processing of the low quality of the kind that is collected in developing countries health systems, and to analyse them to orient policy making for better population health. Regarding the Kenya HMIS dataset, we aim at processing it to make it usable for data analysis, find ways to validate the data, and define data analysis methods that will build on the exceptional variety and depth of the data to inform deciders in the Kenyan Health System.
+The final data set resulting of the project will be useful for a variety Global Health research topics, from epidemiology to health services evaluation.
 
 ## Project Links
 
