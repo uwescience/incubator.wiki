@@ -7,7 +7,7 @@ Most prostitution in the United States is organized through Internet media. This
 
 An early example of our work is the continuous tracking of advertising intensity in different markets. 
 
-![Number of unique ads on display on an escort advertising page on each day of December 2013. The series for each region is divided by the region's mean daily ad count for the month.](https://github.com/uwescience/aspasia/blob/master/sample.png)
+![Number of unique ads on display on an escort advertising page on each day of December 2013. The series for each region is divided by the region's mean daily ad count for the month.](https://raw.githubusercontent.com/wiki/uwescience/incubator/images/henly.png)
 
 ## Project Links
 
