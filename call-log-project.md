@@ -8,6 +8,10 @@ The pervasive and rich data available in today’s networked computing environme
 
 Call Detail Records (CDRs) are one such set of information artifacts, consisting of metadata about mobile phone network calls that are passively collected in log files. These records can provide rich information that is useful for explorations ranging from mobility analysis and location inference to calculating probabilities of new product adoption. 
 
+![](https://github.com/github/uwescience/incubator/calllog-workflow.png)
+
+![](https://github.com/github/uwescience/incubator/calllog-table.png)
+
 
 ### Participants
 * Ian Kelley, Ph.D., Research Consultant, Information School
