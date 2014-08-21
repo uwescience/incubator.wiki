@@ -5,7 +5,7 @@ Call Detail Records (CDRs) are one such set of information artifacts, consisting
 
 
 ## Project Overview
-The goal of this project was to develop methods and infrastructure for analyzing large-scale call detail record (CDR) data.  The first goal of this investigation was to identify the computational challenges that existed when collecting, storing, and analyzing this type of data.  The next stage focused on evaluating different computational environments and middleware that could support the needed data workflow to analyze this data. Due to the scale of the data, project scope and emphasis focused on current state-of-the-art "big data" systems such as MapReduce, Hive, Shark, and Spark.
+The goal of this project was to develop methods and infrastructure for analyzing large-scale call detail record (CDR) data.  The first goal of this investigation was to identify the computational and logistical challenges that existed when collecting, storing, and analyzing this type of data.  The next stage focused on evaluating different tools, environments, and middle-ware that could support the data workflows needed to analyze this data. Due to the size, heterogeneity, and scale of the datasets, project scope and emphasis focused on current state-of-the-art "big data" systems such as MapReduce, Hive, Shark, and Spark.
 
 ### Participants
 * Ian Kelley, Ph.D., Researcher, Information School
