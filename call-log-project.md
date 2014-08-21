@@ -1,10 +1,16 @@
+## Background
+The pervasive and rich data available in today’s networked computing environment provides many major opportunities for innovative data-intensive applications.  Particularly challenging are data analysis projects that rely upon input from millions of sparse, highly dimensional, and dirty data files at can be difficult and time consuming to analyze. 
+
+Call Detail Records (CDRs) are one such set of information artifacts, consisting of metadata about mobile phone network calls that are passively collected in log files. These records can provide rich information that is useful for explorations ranging from mobility analysis and location inference to calculating probabilities of new product adoption. 
+
+
 ## Project Overview
+The goal of this project was to develop methods and infrastructure for analyzing large-scale call detail record (CDR) data.  The first goal of this investigation was to identify the computational challenges that existed when collecting, storing, and analyzing this type of data.  The next stage focused on evaluating different computational environments and middleware that could support the needed data workflow to analyze this data. Due to the scale of the data, project scope and emphasis focused on current state-of-the-art "big data" systems such as MapReduce, Hive, Shark, and Spark.
 
 ### Participants
 * Ian Kelley, Ph.D., Researcher, Information School
 * Andrew Whitaker, Ph.D., Data Scientist, eScience Institute
 
-The goal of this project is to develop methods and infrastructure for analyzing large-scale call detail record (CDR) data.  These data are particularly interesting due to the rich information that can be harvested from them and the range of explorations that can be performed -- e.g., population mobility, the adoption of new projects, reaction to events, etc.  The scale of the data presents major challenges: we have several terabytes of call data dating back several years.  Thus, we are interested in scalable data analytics platforms like Hadoop and Spark.
 
 ## Project Links
 
