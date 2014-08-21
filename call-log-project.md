@@ -1,3 +1,5 @@
+# Efficient Computation on Large Spatiotemporal Network Data
+
 ## Project Overview
 The goal of this project was to develop methods and infrastructure for analyzing large-scale call detail record (CDR) data.  The first goal of this investigation was to identify the computational and logistical challenges that existed when collecting, storing, and analyzing this type of data.  The next stage focused on evaluating different tools, environments, and middle-ware that could support the data workflows needed to analyze this data. Due to the size, heterogeneity, and scale of the datasets, project scope and emphasis focused on current state-of-the-art "big data" systems such as MapReduce, Hive, Shark, and Spark.
 
