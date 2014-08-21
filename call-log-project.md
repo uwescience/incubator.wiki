@@ -20,7 +20,7 @@ Call Detail Records (CDRs) are one such set of information artifacts, consisting
 ### Research Output
 Many aspects to this incubator project contributed to the design of the computational environment at the Information Schools' DataLab.  
 
-The work done in the incubator also contributed to the foundations for thefollowing research paper:
+The work done in the incubator also contributed to the following research paper:
 * I. Kelley and J. Blumenstock “Computational Challenges in the Analysis of Large, Sparse, Spatiotemporal Data.” in Proceedings of ACM HPDC Sixth International Workshop on Data Intensive Distributed Computing (DIDC’14). Vancouver, Canada, June, 2014.  http://dl.acm.org/citation.cfm?id=2608025
 
 ## Project Links
