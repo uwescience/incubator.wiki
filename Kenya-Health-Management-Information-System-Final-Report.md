@@ -3,6 +3,8 @@
 * Advisors: Abie Flaxman and Emmanuela Gakidou, UW Institute for Health Metrics
 * Data scientist: Daniel Halperin, UW eScience Institute
 
+![Measles vaccination](images/MeaslesVacc.png)
+
 ## Project Overview
 Every year, governments spend millions of dollars collecting administrative data which then sit unused because of data access, reliability, and management issues. During this project, we worked with a set of over 5000 monthly reports collected from 2008 to 2012 by the Kenya Health Ministry. These reports are part of the Kenyan Health Management Information System (HMIS), through which hospitals report on a regular basis on the main pathologies they had to treat and the different activities they carried out. This dataset has been collated manually and collected in a diversity of Excel files, which makes it difficult to process and analyse. As a result this type of routine data is seldom used for policy making or health system management.
 
@@ -13,8 +15,6 @@ Our aim was to make this data easily usable for data analysis. We developed a se
 3. Once we were able to produce a reliable dataset in an automated way, we uploaded the data to SQLShare to make it readily available, and we analyzed it programmatically in R. The above figure shows one example of the rich data we now have access to. The figure presents a time series showing Measles vaccination in Kenyan districts from 2008 to 2012. These series and other made available by the project are of primary interest for deciders and public health professional in Kenya.
 
 Our project used simple functions in Python, R and SQL. As such, the methods developed are easily replicable to other datasets of the same type. Also, usability of Excel metadata for clustering and quality assessment of the data is an interesting result on which data managers and analysts can build in a variety of situations.
-
-![Measles vaccination](images/MeaslesVacc.png)
 
 The final data set resulting of the project will be useful for a variety Global Health research topics, from epidemiology to health services evaluation. Ongoing research includes:
 * comparing the administrative data on Malaria to other reports
