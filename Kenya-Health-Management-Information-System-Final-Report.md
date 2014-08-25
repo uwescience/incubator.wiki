@@ -17,9 +17,11 @@ Our aim was to make this data easily usable for data analysis. We developed a se
 Our project used simple functions in Python, R and SQL. As such, the methods developed are easily replicable to other datasets of the same type. Also, usability of Excel metadata for clustering and quality assessment of the data is an interesting result on which data managers and analysts can build in a variety of situations.
 
 The final data set resulting of the project will be useful for a variety Global Health research topics, from epidemiology to health services evaluation. Ongoing research includes:
-* comparing the administrative data on Malaria to other reports
-* studying the effectiveness of government interventions (aka vaccination campaigns) in different districts
-* more?
+* comparing the diagnostic and treatment of Malaria in different zones in the data Kenya to local [pfpr estimations] (http://www.map.ox.ac.uk/browse-resources/endemicity/Pf_mean/world/)
+* exploring the different rates of malaria diagnostics biologic confirmation
+* getting insights on vaccination campaigns logistics and realizations in different zones of Kenya
+* compare data from Kenya to comparable data from other African countries' HMIS
+* evaluate and understand performance of Kenyan health services
 
 ## Project Links
 
