@@ -20,9 +20,10 @@ We tested this hypothesis by combining vaccination-related Twitter data with dat
 
 ## Results
 
+We compared the average sentiment observed by users in each state in 2010 to the H1N1 vaccination rate.  In this case, we would expect a negative correlation; that is, as average sentiment score increases, the H1N1 incidence rate decreases. However, that relationship was not observed in our data; in fact, it appears that some of the states with the highest average sentiment scores also had the highest mumps incidence rates (Figure 5).
+
 ![](images/logistic_sentiment_vacc_rate.png)
 
-We compared the average sentiment observed by users in each state in 2014 to the mumps incidence rate per 100,000 for all cases observed over the period 2009-2013. In this case, we would expect a negative correlation; that is, as average sentiment score increases, the mumps incidence rate decreases. However, that relationship was not observed in our data; in fact, it appears that some of the states with the highest average sentiment scores also had the highest mumps incidence rates (Figure 5).
 
 We also compared the average sentiment observed by users in each state in 2014 to the mumps incidence rate per 100,000 for all cases observed over the period 2009-2013. In this case, we would expect a negative correlation; that is, as average sentiment score increases, the mumps incidence rate decreases. However, that relationship was not observed in our data; in fact, it appears that some of the states with the highest average sentiment scores also had the highest mumps incidence rates.
 ## Project documents
