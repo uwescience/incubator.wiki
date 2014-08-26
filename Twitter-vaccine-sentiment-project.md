@@ -16,6 +16,12 @@ health concern. They used geographic information associated with individual Twit
 “sentiment ratings” of different regions of the US to H1N1 vaccination rates and found a reasonably strong positive 
 correlation (i.e., more positive sentiment, higher vaccination coverage). Our goal is to extend this work by examining whether these clusters can be linked to particular geographic areas at the state or, preferably, sub-state level and whether those areas have experienced outbreaks of vaccine-preventable disease since the original link between autism and the MMR vaccine was published.
 
+We tested this hypothesis by combining vaccination-related Twitter data with data published through the National Notifiable Disease Surveillance System, which provides weekly case counts of newly diagnosed cases of key infectious diseases (including those that are preventable through vaccine) for each state [18]. In the process of working towards this goal, we tested several different sentiment classification methods, collected a new body of vaccination-related Twitter data from 2014, and examined whether the average sentiment expressed on Twitter in 2009 during the H1N1 pandemic was similar to the average sentiment in the same geographic areas in 2014.
+
+## Results
+
+![](images/logistic_sentiment_vacc_rate.png)
+
 ## Project documents
 
 * [Charter](Twitter-Vaccine-Sentiment-Charter)
