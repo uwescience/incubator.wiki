@@ -16,10 +16,10 @@ Call Detail Records (CDRs) are one such set of information artifacts, consisting
 Many aspects to this incubator project contributed to the design of the computational environment at the Information Schools' DataLab. The project not only helped to provide expertise in deployment of the resulting system, but was also instrumental in the data pipeline evaluations.
 
 The resultant DataLab processing environment is depicted as follows:
-![](https://github.com/github/uwescience/incubator/calllog-workflow.png)
+![](images/calllog-workflow.png)
 
 This was the result of an in-depth evaluation of the following technologies, some of which have benchmarks listed below:
-![](https://github.com/github/uwescience/incubator/calllog-table.png)
+![](images/calllog-table.png)
 
 ## Research Output & Future Directions
 The work done in the incubator also contributed to the development of a research paper, and helped to define future development and directions.
