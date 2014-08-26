@@ -1,5 +1,9 @@
 # Efficient Computation on Large Spatiotemporal Network Data
 
+## Key Personnel
+* Ian Kelley, Ph.D., Research Consultant, Information School
+* Andrew Whitaker, Ph.D., Research Scientist, eScience Institute
+
 ## Background
 The pervasive and rich data available in today’s networked computing environment provides many major opportunities for innovative data-intensive applications.  Particularly challenging are data analysis projects that rely upon input from millions of sparse, highly dimensional, and dirty data files at can be difficult and time consuming to analyze. 
 
@@ -8,9 +12,6 @@ The goal of this project was to develop methods and infrastructure for analyzing
 
 Call Detail Records (CDRs) are one such set of information artifacts, consisting of metadata about mobile phone network calls that are passively collected in log files. These records can provide rich information that is useful for explorations ranging from mobility analysis and location inference to calculating probabilities of new product adoption. 
 
-## Participants
-* Ian Kelley, Ph.D., Research Consultant, Information School
-* Andrew Whitaker, Ph.D., Research Scientist, eScience Institute
 
 ## Actionable Output
 Many aspects to this incubator project contributed to the design of the computational environment at the Information Schools' DataLab. The project not only helped to provide expertise in deployment of the resulting system, but was also instrumental in the data pipeline evaluations.
