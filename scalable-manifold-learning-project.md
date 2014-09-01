@@ -1,5 +1,5 @@
 - Project lead: [Marina Meila](http://www.stat.washington.edu/mmp/), UW Department of Statistics
-- eScience Liaison: [Jake VanderPlas](http://www.vanderplas.com), UW eScience Institute
+- eScience Liaison: [Jake VanderPlas](http://www.vanderplas.com), Director of Research - Physical Sciences, UW eScience Institute
 
 ![](http://www.stat.washington.edu/mmp/out/ring-myspectral.png)
 
