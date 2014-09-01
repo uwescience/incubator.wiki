@@ -1,8 +1,8 @@
-Project Lead: Alicia Hotovec-Ellis
+**Project Lead:** Alicia Hotovec-Ellis
 
-eScience Liaison: Jake Vanderplas
+**eScience Liaison:** Jake Vanderplas
 
-Advisor: John Vidale
+**Advisor:** John Vidale
 
 ### Final Report
 
