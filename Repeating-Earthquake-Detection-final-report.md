@@ -1,8 +1,8 @@
-**Project Lead:** Alicia Hotovec-Ellis
 
-**eScience Liaison:** Jake Vanderplas
-
-**Advisor:** John Vidale
+## Key Personnel
+* Project Lead: Alicia Hotovec-Ellis, Graduate Researcher, Earth and Space Sciences
+* Advisor: John Vidale, Professor,  Earth and Space Sciences
+* eScience Liaison: Jake Vanderplas, Director of Research - Physical Sciences, UW eScience Institute
 
 ### Final Report
 
