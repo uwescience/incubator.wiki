@@ -1,3 +1,8 @@
+
+Project Lead: Alicia Hotovec-Ellis
+eScience Liaison: Jake Vanderplas
+Advisor: John Vidale
+
 ### Final Report
 
 In this project, we aimed to provide an open-source tool for seismologists to cluster repeating earthquakes in continuous data. The primary focus was to do this in near real-time as part of network operations (e.g., for the Pacific Northwest Seismic Network (PNSN)), but also have the flexibility to work with archived data. Most processing of repeating earthquakes requires _a priori_ knowledge of what the earthquakes look like, which is not possible in real-time.
