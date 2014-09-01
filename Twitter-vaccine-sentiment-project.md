@@ -1,7 +1,7 @@
 ## Key Personnel
 * Project lead: Benjamin Brooks, UW Institute for Health Metrics and Evaluation
 * Advisor: Abie Flaxman, UW Institute for Health Metrics and Evaluation
-* Data Scientist: Andrew Whitaker, UW eScience Institute
+* eScience Liaison: Andrew Whitaker, UW eScience Institute
 
 ## Overview
 
