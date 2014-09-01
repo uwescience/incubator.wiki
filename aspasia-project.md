@@ -1,7 +1,7 @@
 ## Key Personnel
 
-* Sam Henly, a PhD student in the UW Department of Economics, is the project lead.
-* Andrew Whitaker is the eScience collaborator for ASPASIA.
+* Project Lead: Sam Henly, a PhD student in the UW Department of Economics, is the project lead.
+* eScience Liaison: Andrew Whitaker, Data Scientist, eScience Institute
 
 ## Overview
 
