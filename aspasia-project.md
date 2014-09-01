@@ -1,6 +1,6 @@
 ## Key Personnel
 
-* Project Lead: Sam Henly, a PhD student in the UW Department of Economics, is the project lead.
+* Project Lead: Sam Henly, a PhD student in the UW Department of Economics
 * eScience Liaison: Andrew Whitaker, Data Scientist, eScience Institute
 
 ## Overview
