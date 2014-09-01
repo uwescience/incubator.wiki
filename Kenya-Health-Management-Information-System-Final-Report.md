@@ -1,7 +1,7 @@
 ## Key personnel
 * Project lead: Gregoire Lurton, UW Institute for Health Metrics and Evaluation
 * Advisors: Abie Flaxman and Emmanuela Gakidou, UW Institute for Health Metrics
-* Data scientist: Daniel Halperin, UW eScience Institute
+* eScience Liaison: Daniel Halperin, UW eScience Institute
 
 ![Measles vaccination](images/MeaslesVacc.png)
 
