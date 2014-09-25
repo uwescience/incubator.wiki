@@ -19,7 +19,7 @@ There is a printer in 326A.  You can connect to it via the "esci" wireless netwo
 * Analysis of .gov web archive data
   - Emily Gade (Political science)
 * Innovation: Evidence from Patents
-  - Matthew Denes (Business school)
+  - Matthew Denes (Finance and Business Economics)
 * Analysis of large-scale patterns in phytoplankton diversity
   - Sophie Clayton (Oceanography)
 
