@@ -1,5 +1,5 @@
 * [Kernel-Based Moving Object Detection](moving-object-detection)
-  - Andrew Becker (Astronomy), _Jake Vanderplas_ (eScience)
+  - Andrew Becker (Astronomy), _Jake Vanderplas_ (eScience), _Daniel Halperin_ (eScience)
 * [Students' sleep and academic performance](sleep-performance)
   - Ângela Katsuyama (Biology), _Bill Howe_ (eScience), _Daniel Halperin_ (eScience) 
 * [Simulating Competition in the U.S. Airline Industry](airline-competition)
