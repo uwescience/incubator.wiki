@@ -8,20 +8,9 @@ You should have access to Sieg 319, which has a refrigerator, sink, microwave, e
 
 There is a printer in 326A.  You can connect to it via the "esci" wireless network.  The password is written on the whiteboard.  Look for a Brother printer in the "Nearby Printers" menu.
 
-## Projects
+## Links
 
-* Simulating Competition in the U.S. Airline Industry
-  - Carlos A. Manzanares (Economics)
-* Kernel-Based Moving Object Detection
-  - Andrew Becker (Astronomy)
-* Students' sleep and academic performance
-  - Ângela Katsuyama (Biology)
-* Analysis of .gov web archive data
-  - Emily Gade (Political science)
-* Innovation: Evidence from Patents
-  - Matthew Denes (Finance and Business Economics)
-* Analysis of large-scale patterns in phytoplankton diversity
-  - Sophie Clayton (Oceanography)
+* [Fall 2014 projects](Fall-2014-projects)
 
 ## Old Links
 
