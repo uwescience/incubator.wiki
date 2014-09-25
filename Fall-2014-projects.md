@@ -1,12 +1,12 @@
-* Simulating Competition in the U.S. Airline Industry
+* [Simulating Competition in the U.S. Airline Industry](airline-competition)
   - Carlos A. Manzanares (Economics), _Andrew Whitaker_ (eScience)
-* Kernel-Based Moving Object Detection
+* [Kernel-Based Moving Object Detection](moving-object-detection)
   - Andrew Becker (Astronomy), _Jake Vanderplas_ (eScience)
-* Students' sleep and academic performance
+* [Students' sleep and academic performance](sleep-performance)
   - Ângela Katsuyama (Biology), _Dan Halperin_ (eScience), _Bill Howe_ (eScience)
-* Analysis of .gov web archive data
+* [Analysis of .gov web archive data](dotgov_data)
   - Emily Gade (Political science), _Dan Halperin_ (eScience), _Andrew Whitaker_ (eScience)
-* Innovation: Evidence from Patents
+* [Innovation: Evidence from Patents](patent-analysis)
   - Matthew Denes (Finance and Business Economics), _Andrew Whitaker_ (eScience)
-* Analysis of large-scale patterns in phytoplankton diversity
+* [Analysis of large-scale patterns in phytoplankton diversity](phytoplankton)
   - Sophie Clayton (Oceanography), _Dan Halperin_ (eScience)
