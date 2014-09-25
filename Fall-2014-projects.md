@@ -3,7 +3,7 @@
 * Kernel-Based Moving Object Detection
   - Andrew Becker (Astronomy), _Jake Vanderplas_ (eScience)
 * Students' sleep and academic performance
-  - Ângela Katsuyama (Biology) _Dan Halperin_ (eScience), _Bill Howe_ (eScience)
+  - Ângela Katsuyama (Biology), _Dan Halperin_ (eScience), _Bill Howe_ (eScience)
 * Analysis of .gov web archive data
   - Emily Gade (Political science), _Dan Halperin_ (eScience), _Andrew Whitaker_ (eScience)
 * Innovation: Evidence from Patents
