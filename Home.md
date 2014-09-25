@@ -10,6 +10,19 @@ There is a printer in 326A.  You can connect to it via the "esci" wireless netwo
 
 ## Projects
 
+* Simulating Competition in the U.S. Airline Industry
+  - Carlos A. Manzanares (Economics)
+* Kernel-Based Moving Object Detection
+  - Andrew Becker (Astronomy)
+* Students' sleep and academic performance
+  - Ângela Katsuyama (Biology)
+* Analysis of .gov web archive data
+  - Emily Gade (Political science)
+* Innovation: Evidence from Patents
+  - Matthew Denes (Business school)
+* Analysis of large-scale patterns in phytoplankton diversity
+  - Sophie Clayton (Oceanography)
+
 ## Old Links
 
 * [Spring 2014 projects](Spring-2014-projects)
