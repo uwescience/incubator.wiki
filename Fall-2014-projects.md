@@ -1,7 +1,7 @@
 * Simulating Competition in the U.S. Airline Industry
   - Carlos A. Manzanares (Economics), _Andrew Whitaker_ (eScience)
 * Kernel-Based Moving Object Detection
-  - Andrew Becker (Astronomy), _Dan Halperin_ (eScience)
+  - Andrew Becker (Astronomy), _Jake Vanderplas_ (eScience)
 * Students' sleep and academic performance
   - Ângela Katsuyama (Biology) _Dan Halperin_ (eScience), _Bill Howe_ (eScience)
 * Analysis of .gov web archive data
