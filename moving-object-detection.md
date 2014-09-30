@@ -1,6 +1,7 @@
 ## Schedule
- * 9:45 on Tuesdays, incubator standup
- * XX on Thursdays, +astro meetings
+ * ACB will be incubating 9:45/10am-1pm on Tues/Thurs
+ * 9:45am on Tuesdays, incubator standup
+ * 11:00am on Thursdays, +astro meetings
 
 ## Goals
  * Minimum: Ingest of data into storage solution, and nominal queries implemented to access pixels based on [position,time] constraints
