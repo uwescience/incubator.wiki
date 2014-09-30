@@ -16,3 +16,10 @@ Data is revolutionizing all fields of science including political science. Manag
     - Apply resources for text analytics and visualization to data
     - Explore extending Myria to perform standard text mining including entity extraction and topic modeling
 
+## Project Team:
+* Project lead (who will spend time in the Data Science Studio): 
+    - Emily Gade (ekgade@uw.edu) Ph.C., Center for American Politics and Public Policy (cappp.org); Department of Political Science
+
+* Faculty (who are trying to start a long-term collaboration based on this project) : 
+    - John D. Wilkerson (jwilker@uw.edu), Center for American Politics and Public Policy (cappp.org); Department of Political Science
+    - Magdalena Balazinska (magda@cs.washington.edu), Dept. of Computer Science & Eng.
