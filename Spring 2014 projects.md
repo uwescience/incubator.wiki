@@ -8,5 +8,5 @@
   - GreÌgoire Lurton, Abraham Flaxman, Assistant Professor, Emmanuela Gakidou, Kelsey Moore, Benjamin Brooks, _Daniel Halperin_
 * [Scalable Manifold Learning for Large Astronomical Survey Data](scalable-manifold-learning-project)
   - Marina Meilǎ, _Jake Vanderplas_
-* [Automated Detection and Analysis of Repeating Earthquakes](repeating-earthquake-project)  
+* [Automated Detection and Analysis of Repeating Earthquakes](Repeating-Earthquake-Detector-Project)  
   - Alicia Hotovec-Ellis, Kate Allstadt, Jon Connolly, and John Vidale, _Jake Vanderplas_
