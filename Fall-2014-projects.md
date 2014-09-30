@@ -8,5 +8,5 @@
   - Emily Gade (Political science), _Daniel Halperin_ (eScience), _Andrew Whitaker_ (eScience)
 * [Innovation: Evidence from Patents](patent-analysis)
   - Matthew Denes (Finance and Business Economics), _Andrew Whitaker_ (eScience)
-* [Analysis of large-scale patterns in phytoplankton diversity](phytoplankton)
+* [Analysis of large-scale patterns in phytoplankton diversity](Patterns-in-phytoplankton-diversity)
   - Sophie Clayton (Oceanography), _Daniel Halperin_ (eScience)
