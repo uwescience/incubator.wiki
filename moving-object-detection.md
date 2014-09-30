@@ -3,9 +3,9 @@
  * XX on Thursdays, +astro meetings
 
 ## Goals
- * Minimum: 
- * Nominal: 
- * Stretch: 
+ * Minimum: Ingest of data into storage solution, and nominal queries implemented to access pixels based on [position,time] constraints
+ * Nominal: Recovery of known objects from subset of data (selected to contain known objects)
+ * Stretch: Recovery of new objects from same subset of data
 
 ## Proposal
 This proposal outlines a novel computational algorithm designed to uncover the signatures of moving objects below the detection thresholds of single astronomical images.  The digital tracking algorithm, entitled Kernel-Based Moving Object Detection (*KB-MOD*), includes the following enhancements over traditional techniques: an improved order of operations to speed computation by a factor of 100; a probabilistic framework that enables the user to make principled decisions about when the search has been successful, and when it may be terminated; and incorporation of modern statistical and data management techniques to optimize implementation of the search algorithm.  This project was recently selected for 3 years of funding by the National Science Foundation.  
