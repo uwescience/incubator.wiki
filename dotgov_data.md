@@ -13,7 +13,7 @@ Data is revolutionizing all fields of science including political science. Manag
 
 * Stretch:  
     - Create an interface for sharing data with other users (private and public)
-    - Apply resources for text analytics and visualization to data
+    - Apply resources for text analytics and visualization to data (perhaps D3?)
     - Explore extending Myria to perform standard text mining including entity extraction and topic modeling
 
 ## Project Team:
