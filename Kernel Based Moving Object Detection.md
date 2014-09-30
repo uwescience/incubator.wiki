@@ -5,8 +5,8 @@
  * 3:30pm on Thurs Dec 4, final presentations
 
 ## Goals
- * Minimum: Ingest of data into storage solution, and nominal queries implemented to access pixels based on [position,time] constraints
- * Nominal: Recovery of known objects from subset of data (selected to contain known objects)
+ * Minimum: Ingest of data into storage solution, and nominal queries implemented to access pixels based on [position,time] constraints.  Recovery of known objects from subset of data (selected to contain known objects).  
+ * Nominal: Understand scaling and bottlenecks
  * Stretch: Recovery of new objects from same subset of data
 
 ## Proposal
