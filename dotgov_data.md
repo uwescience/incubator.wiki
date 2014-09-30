@@ -7,7 +7,7 @@ Data is revolutionizing all fields of science including political science. Manag
     - Collect a subset of .gov data and parse it out from hadoop into relational database
 
 * Expected:
-    - Use statistical methods designed to target "hard to study" populations to make inferences about what's missing from the existing captures (what universe of websites do we have, how complete is it, how much is missing)
+    - Use statistical methods designed to measure "hard to study" populations (e.g. "link-tracing sampling") to make inferences about what's missing from the existing captures (what universe of websites do we have, how complete is it, how much is missing)
     - Understand how the web and web use has changed in the last 20 years to help with reliability and validity concerns 
     - Migrate other pre-existing CAPPP relational databases now on Amazon into Myria (or into SQL - combine with existing CAPPP data)
 
