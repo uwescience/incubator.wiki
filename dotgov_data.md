@@ -1,6 +1,6 @@
 ## Project Summary:
 
-Data is revolutionizing all fields of science including political science. Managing unstructured data (particularly text) is a non-trivial challenge for social scientists, especially at a large scale. An example is the .gov dataset curated by the Internet Archive (IA). The IA curates web crawls from 1996 to the present, and has carved out a database of all .gov pages. These pages have been parsed so that it is possible to query (for example) just the .html text. The resulting 82 TB database (WARC format) is currently hosted pro bono by a private company (Altiscale), distributed across a dozen or so servers. Running a query via Hadoop takes about 2 days. Investigating research questions using Altiscale is a very time consuming process (and beyond the technical ability of nearly all political scientists). As well, we hope to identify and circumvent key challenges faced as a result of non-scientific research design that were used for web crawls and the changing nature of content now posted on the web.
+Data is revolutionizing all fields of science including political science. Managing unstructured data (particularly text) is a non-trivial challenge for social scientists, especially at a large scale. An example is the .gov dataset curated by the Internet Archive ([IA](https://archive.org/index.php)). The IA curates web crawls from 1996 to the present, and has carved out a database of all .gov pages. These pages have been parsed so that it is possible to query (for example) just the .html text. The resulting 82 TB database (WARC format) is currently hosted pro bono by a private company ([Altiscale](https://altiscale.zendesk.com/hc/en-us/categories/200065277-Altiscale-Cluster-Service)), distributed across a dozen or so servers. Running a query via Hadoop takes about 2 days. Investigating research questions using Altiscale is a very time consuming process (and beyond the technical ability of nearly all political scientists). As well, we hope to identify and circumvent key challenges faced as a result of non-scientific research design that were used for web crawls and the changing nature of content now posted on the web.
 
 ## Project Goals
 * Minimum: 
@@ -18,7 +18,7 @@ Data is revolutionizing all fields of science including political science. Manag
 
 ## Project Team:
 * Project lead (who will spend time in the Data Science Studio): 
-    - Emily Gade (ekgade@uw.edu) Ph.C., Center for American Politics and Public Policy (cappp.org); Department of Political Science
+    - Emily Gade (ekgade@uw.edu) Ph.C., [Center for American Politics and Public Policy](www.cappp.org); Department of Political Science
 
 * Faculty (who are trying to start a long-term collaboration based on this project) : 
     - John D. Wilkerson (jwilker@uw.edu), Center for American Politics and Public Policy (cappp.org); Department of Political Science
