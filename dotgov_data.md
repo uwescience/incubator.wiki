@@ -4,11 +4,11 @@ Data is revolutionizing all fields of science including political science. Manag
 
 ## Project Goals
 * Minimum: 
-    - Collect a subset of .gov data and parse it out from hadoop into relational database (Provide data that can answer a set of diverse but concrete questions)
-    - Put data in database and answer the proposed questions
+    - Collect a subset of .gov data and parse it out from Hadoop into relational database (Provide data that can answer a set of diverse but concrete questions). Possible subsets include: Climate Change related pages; history of the White House Web Domain; threat related terms.
+    - Put data into an SQL database and use it to answer some of the proposed questions.
 
 * Expected:
-    - For at least two of the questions above, construct reliability and validity measures (e.g. link-tracing sampling)
+    - Construct reliability and validity measures (e.g. link-tracing sampling)
     - Develop and document a repeatable process for asking new questions over the data 
 
 * Stretch:  
