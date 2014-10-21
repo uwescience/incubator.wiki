@@ -3,6 +3,9 @@
 >Project Lead: Ângela Katsuyama, postdoc, Department of Biology
 
 ##  Project summary/Objectives:
+
+[[Sleep Performance Project: List of Goals]]
+
 ### 1) Research goals: 
 >Investigate correlations between sleep patterns and student’s academic performance. Performance is
 measured as grades (midterms, quizzes, assignments etc). Sleep patterns will consider: chronotype (preference to be an evening vs. a morning type), social jetlag (difference in sleep timing between workdays and weekends), variability in sleep onset and duration, along with other sleep parameters.
