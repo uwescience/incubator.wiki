@@ -21,5 +21,5 @@ Data are revolutionizing all fields of science including political science. Mana
     - Emily Gade (ekgade@uw.edu) Ph.D Candidate, [Center for American Politics and Public Policy](http://cappp.org/); [Department of Political Science](http://www.polisci.washington.edu/)
 
 * Faculty (who are trying to start a long-term collaboration based on this project) : 
-    - John D. Wilkerson (jwilker@uw.edu), [Center for American Politics and Public Policy](www.cappp.org); [Department of Political Science](http://www.polisci.washington.edu/)
+    - John D. Wilkerson (jwilker@uw.edu), [Center for American Politics and Public Policy](http://cappp.org/); [Department of Political Science](http://www.polisci.washington.edu/)
     - Magdalena Balazinska (magda@cs.washington.edu), [Dept. of Computer Science & Eng.](https://www.cs.washington.edu/)
