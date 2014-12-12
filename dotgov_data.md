@@ -40,4 +40,6 @@ The second dataset is the full text of any parsed text capture that mentioned at
 
 We were also able to determine that the only "complete crawls" of the .gov domaine were done around election cycles, making the periods between Nov and Jan in 2004, 2008, 2010 and 2012 the "gold standard" for our project. a total count of terms from those times, and a total count of URLs from those times, should represent an "exhaustive" crawl of the .gov domain. 
 
-We have presented the data at the PoliInformatics Conference, and will make the data public via the [PInet website](http://poliinformatics.org/). Code is available on my [github site](https://github.com/ekgade/.govDataAnalysis).
+We have presented the data at the PoliInformatics Conference, and will make the data public via the [PInet website](http://poliinformatics.org/). Code is available on my [github site](https://github.com/ekgade/.govDataAnalysis). We are working on two papers based on this data, one is a methodological paper presenting the .gov data as a potential tool for social science research, and describing the methods and hurdles involved. The second is an "agenda analysis" about threat construction in the United States.
+
+In short, we achieved all the key goals that we set out to conconquer (albeit not in the ways we had originally envisioned). The incubator was a huge success for us and we are very grateful to Andrew Whitaker, Bill Howe, and Dan Halperin for their time and support, and to the eScience institute, for presenting this opportunity.  
