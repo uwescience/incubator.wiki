@@ -44,4 +44,5 @@ For code, please see our [github repository](https://github.com/uwescience/seafl
 
 ##Final Report
 
-One of the main aims of this project was to 
+One of the main aims of this project was to bring together SeaFlow data from 18 different cruises, along with associated environmental data, and explore macro-ecological patterns in phytoplankton in the North Pacific. In effect we are working with two associated datasets, one is derived from SeaFlow, and includes the optical properties of the particles measured, and a general classification of each particle (e.g. beads, noise, phytoplankton), the second dataset includes all of the environmental data collected by the ship's underway system (e..g temperature, salinity). This represented >500GB of data stored in a somewhat complex file system. The first step in the project was to transfer all of this data to the Myria database system. This initial step also involved "cleaning" the environmental data, which was not all in a standardized format, and needed to be interpolated spatially/temporally to coincide with the SeaFlow data. 
+
