@@ -1,4 +1,4 @@
-##Project summary:
+##Project summary
 Microscopic algae (called phytoplankton) form the base of the oceanic food chain, and are key
 players in the biogeochemical cycles of many climatically-active elements. Ecological theory
 predicts that diverse ecosystems are more stable, i.e. more resistant to stressors, than less diverse
@@ -18,8 +18,30 @@ collected during 18 oceanographic cruises, we will conduct a meta-analysis of th
 cytometric diversity, and how these relate to other biotic and abiotic variables (e.g. temperature,
 salinity, density gradients, biomass).
 
-##Project goals:
+For most recent update, please see [our blog](http://sophieclayton.github.io).
 
-* **minimum:** SDS data properly binned and uploaded to Myria (**done**), standardize data across cruises (**done**), calculate diversity indices (**done**), produce maps of biodiversity (**done**), explore spatial/temporal variations in patterns (**done**).
-* **expected:** explore correlations between diversity indices and physical properties (e.g. temperature, salinity, gradients), i.e. produce scatter/heatmap plots of data (**done**), maintain blog describing progress (**done**).
-* **stretch:** develop a tutorial so that others can manipulate seaflow data in Myria, develop methods paper for a general oceanography audience, ipython notebooks for plots (**done**).
+For final project report, please see below.
+
+For code, please see our [github repository](https://github.com/uwescience/seaflow-myria).
+
+##Project goals
+
+* Minimum: 
+  * SDS data properly binned and uploaded to Myria (**done**) 
+  * standardize data across cruises (**done**)
+  * calculate diversity indices (**done**)
+  * produce maps of biodiversity (**done**)
+  * explore spatial/temporal variations in patterns (**done**).
+
+* Expected:
+  * explore correlations between diversity indices and physical properties (e.g. temperature, salinity, gradients), i.e. produce scatter/heatmap plots of data (**done**)
+  * maintain blog describing progress (**done**).
+
+* Stretch: 
+  * develop a tutorial so that others can manipulate seaflow data in Myria
+  * develop methods paper for a general oceanography audience 
+  * ipython notebooks for plots (**done**)
+
+##Final Report
+
+One of the main aims of this project was to 
