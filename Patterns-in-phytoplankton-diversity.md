@@ -50,4 +50,7 @@ The data was collected with three different SeaFlow instruments, over the course
 
 Although we chose to do a lot of the data analysis "heavy lifting" using Myria, we also made heavy use of iPython notebooks for downloading and visualizing the results of Myria queries. A collection of iPython notebooks used to produce maps and figures from the data are stored in [this repository](https://github.com/uwescience/seaflow-myria/tree/master/ipython_notebooks).
 
+![](https://github.com/sophieclayton/sophieclayton.github.io/blob/master/images/N0_map.png)  
+**Figure 1.** Map of cytometric diversity (N0) calculated using Myria and produced using the basemap package in Python.
+
 We have achieved all of our key goals with this project, not least of which was building a framework within which we could quickly run analyses on the entire SeaFlow dataset. We now have a data analysis pipeline using Myria for the "big data" tasks that filter/reduce the data to smaller datasets which can be easily manipulated and visualized using Python. We are working on methods/outlook paper describing our approach to dealing with oceanographic "big data" and outlining a general recipe for dealing with similar datasets incorporating data from different sources. 
