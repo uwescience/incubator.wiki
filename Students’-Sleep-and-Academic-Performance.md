@@ -33,3 +33,14 @@ To achieve our goals, the following steps were taken:
 -	Surprisingly, we did not find a correlation between sleep onset mean or sleep onset variability with grades. The only significant results were when sleep diary wake time variability was compared with some grades and when sleep diary rise time variability (regarding the time when the students really got out of bed) was compared with the final midterm grade. However, higher grades were correlated with higher standard deviations, which was the opposite of what we predicted. Correlations were also not so strong. Therefore, we need a bigger sample size to make conclusive remarks.  
 -	Our collected data agrees with the literature: 1-) late chronotypes tend to have bigger social jetlags, 2-) chronotype questionnaires scores correlate with each other, 3-) female tend to be earlier chronotypes than males of the same age group.
 
+## **Future directions:**
+
+Some of the future directions are: 
+
+1-) Use iPhyton for graphing. 
+2-) Automatically extract individual waveform information. 
+3-) Obtain a bigger sample size to improve quality of results.
+4-) Publish findings. 
+
+## **Links**: 
+proposal
