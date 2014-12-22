@@ -18,8 +18,18 @@ Our main goal was to determine potential correlations between sleep parameters a
 To achieve our goals, the following steps were taken: 
 
 1-) Parsing the activity and light data (by Bill Howe), which generated two datasets: one dataset containing the watch statistics used for comparisons with sleep diary information, and another dataset containing the raw data used for waveform analysis. Waveforms portray activity counts or light exposure across time.   
+
 2-) Generation of SQL Share queries to obtain the following information:  
 -	Waveforms: the original 15 seconds of activity/light data was binned into 10-min intervals to obtain average/SEM across time, for weekday and weekend, for each student. This dataset was then used to calculate the average/SEM for the entire class. Student codes were used as identifier at all times for confidentiality purposes. These automatically-generated waveforms were compared to manually-generated waveforms. 
 -	Bed time, wake time and rise time comparisons between actiwatch data and sleep diary information to assess accuracy of self-reported data. 
 -	Correlations between the sleep parameters (averages and variability of bedtime, waketime, risetime, sleep duration, chronotype score, social jetlag), and grades (final midterm grade, final quiz grade, final weekly quiz grade, final quarter grade), as well as between sleep parameters and gender. The variability in sleep times was based on standard deviation in minutes. 
 -	 Chronotype analysis to compare scores from two different chronotype questionnaires used in this study and to correlate chronotype to social jetlag.  
+
+## **Results/Conclusions:**
+ 
+-	The waveforms obtained from automatic analysis using SQL share are identical to waveforms obtained from manual analysis. However, automatic analysis allows data processing and plotting within minutes/hours as oppose to days/weeks.
+-	During weekends, students go to bed later, wake up later and sleep more than during weekdays. On weekends, the light exposure in the morning is also delayed. 
+-	Self-reported diary information correlated with actiwatch data when looking at bed time and wake time. 
+-	Surprisingly, we did not find a correlation between sleep onset mean or sleep onset variability with grades. The only significant results were when sleep diary wake time variability was compared with some grades and when sleep diary rise time variability (regarding the time when the students really got out of bed) was compared with the final midterm grade. However, higher grades were correlated with higher standard deviations, which was the opposite of what we predicted. Correlations were also not so strong. Therefore, we need a bigger sample size to make conclusive remarks.  
+-	Our collected data agrees with the literature: 1-) late chronotypes tend to have bigger social jetlags, 2-) chronotype questionnaires scores correlate with each other, 3-) female tend to be earlier chronotypes than males of the same age group.
+
