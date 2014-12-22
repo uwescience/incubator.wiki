@@ -12,3 +12,14 @@ This project investigates the impact of sleep in college academic performance. W
 The datasets consisted of: 1-) Activity and light exposure to three wavelengths, as well as white light, collected over 6 days (including one weekend) using a wrist actimeter (ActiWatch®); 2-) Sleep diary containing information about bed time, wake time, rise time, sleep duration and number of disturbances throughout the night (and of what kind), all self-reported throughout the days the student was wearing the watch; 3-) Chronotype score based on validated questionnaires from the literature; 4-) Grades (midterms, quizzes and final grade). 
 
 Our main goal was to determine potential correlations between sleep parameters and grades. We specifically assessed how light exposure is associated with to sleep patterns, and whether day-to-day variability or weekday vs. weekend variability have impact in academic performance. The challenge was to automatize data analysis across the entire population of students so this project could be scaled-up.   
+
+## **Methods:**
+
+To achieve our goals, the following steps were taken: 
+
+1-) Parsing the activity and light data (by Bill Howe), which generated two datasets: one dataset containing the watch statistics used for comparisons with sleep diary information, and another dataset containing the raw data used for waveform analysis. Waveforms portray activity counts or light exposure across time.   
+2-) Generation of SQL Share queries to obtain the following information:  
+-	Waveforms: the original 15 seconds of activity/light data was binned into 10-min intervals to obtain average/SEM across time, for weekday and weekend, for each student. This dataset was then used to calculate the average/SEM for the entire class. Student codes were used as identifier at all times for confidentiality purposes. These automatically-generated waveforms were compared to manually-generated waveforms. 
+-	Bed time, wake time and rise time comparisons between actiwatch data and sleep diary information to assess accuracy of self-reported data. 
+-	Correlations between the sleep parameters (averages and variability of bedtime, waketime, risetime, sleep duration, chronotype score, social jetlag), and grades (final midterm grade, final quiz grade, final weekly quiz grade, final quarter grade), as well as between sleep parameters and gender. The variability in sleep times was based on standard deviation in minutes. 
+-	 Chronotype analysis to compare scores from two different chronotype questionnaires used in this study and to correlate chronotype to social jetlag.  
