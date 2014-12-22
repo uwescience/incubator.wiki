@@ -43,4 +43,5 @@ Some of the future directions are:
 4-) Publish findings. 
 
 ## **Links**: 
-[Proposal](https://github.com/uwescience/incubator/wiki/sleep-performance)
+[Proposal](https://github.com/uwescience/incubator/wiki/sleep-performance)  
+[Final Presentation](https://github.com/uwescience/incubator/blob/master/2014-Fall/final_presentations/Katsuyama_Data%20Science%20Incubator%20talk%20Fall%202014_final.pdf)
