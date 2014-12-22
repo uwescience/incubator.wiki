@@ -37,9 +37,9 @@ To achieve our goals, the following steps were taken:
 
 Some of the future directions are: 
 
-1-) Use iPhyton for graphing. 
-2-) Automatically extract individual waveform information. 
-3-) Obtain a bigger sample size to improve quality of results.
+1-) Use iPhyton for graphing.   
+2-) Automatically extract individual waveform information.   
+3-) Obtain a bigger sample size to improve quality of results.  
 4-) Publish findings. 
 
 ## **Links**: 
