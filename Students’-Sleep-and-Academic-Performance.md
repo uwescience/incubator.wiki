@@ -4,7 +4,7 @@
 **_Advisor_**: Horacio O. de la Iglesia, UW Biology  
 **_UW e-Science Institute Liaison_**: Bill Howe, Associate Director and Senior Data Science Fellow, Computer Science & Engineering, and Daniel Halperin, Director of Research for Scalable Data Analytics
 
-Waveform Picture 
+![](http://prose.io/#angelamka/angelamka.github.io/activity_waveform_entire_class.jpg) 
 
 # Project Overview:
 
