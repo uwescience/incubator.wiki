@@ -18,3 +18,6 @@ For a final project report, please see below.
 * Complete Expected goals
 * Run VFE and CS steps on larger than 1% samples
 * Visualize and interpret initial results 
+
+#Project Team
+* Project lead: Carlos A. Manzanares (carlos.a.manzanares@vanderbilt.edu), PhD Candidate, [Department of Economics, Vanderbilt University](http://as.vanderbilt.edu/econ/) (visiting PhD student, [Department of Economics, University of Washington](http://econ.washington.edu/)).
