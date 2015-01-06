@@ -51,22 +51,36 @@ In summary, I've listed the original goals with their status:
 
 #####Project Goals
 Minimum
-* Complete the DA step on a 1% DB1B sample. 
+* Complete the DA step on a 1% DB1B sample
 
-STATUS: more than complete (64% DB1B sample on 17 of 20 quarters)
+  STATUS: more than complete (64% DB1B sample on 17 of 20 quarters).
 
-* Run the VFE step completely on a 1% DB1B sample using an Amazon EC2 instance. 
+* Run the VFE step completely on a 1% DB1B sample using an Amazon EC2 instance 
 
-STATUS: more than complete (64% DB1B sample on 2 of 20 quarters)
+  STATUS: more than complete (64% DB1B sample on 2 of 20 quarters).
 
 Expected
-* Complete "Minimum" goals. 
-#* STATUS: more than complete (see above)
-* Run CS step on 1% DB1B sample using an Amazon EC2 instance. STATUS: Incomplete, but given the similarity of the VFE and CS steps, this is attainable soon.
+* Complete "Minimum" goals 
+
+  STATUS: more than complete (see above).
+
+* Run CS step on 1% DB1B sample using an Amazon EC2 instance
+
+  STATUS: Incomplete, but given the similarity of the VFE and CS steps, this is attainable soon.
 
 Stretch
 * Complete "Expected" goals
+
+  STATUS: Nearly complete, see above.  
+
 * Run VFE and CS steps on larger than 1% samples
+
+  STATUS: More than complete for VFE (64% raw DB1B sample).  Nearly complete (and exceeded) for CS step.
+
 * Visualize and interpret initial results 
+
+  STATUS: Incomplete, but attainable with completion of CS step.
+
+During the eScience Fall 2014 Incubator, I have learned an extraordinary amount.  I wanted to highlight some of the skills I acquired through the program. 
 
 Skills acquired: 
