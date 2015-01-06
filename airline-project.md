@@ -21,3 +21,5 @@ For a final project report, please see below.
 
 #Project Team
 * Project lead: Carlos A. Manzanares (carlos.a.manzanares@vanderbilt.edu), PhD Candidate, [Department of Economics, Vanderbilt University](http://as.vanderbilt.edu/econ/) (visiting PhD student, [Department of Economics, University of Washington](http://econ.washington.edu/)).
+
+#Final Report
