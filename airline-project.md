@@ -50,7 +50,7 @@ My eScience Fall Incubator experience can be best summarized by the following ch
 In summary, I've listed the original goals with their status: 
 
 #####Project Goals
-Minimum
+######Minimum
 * Complete the DA step on a 1% DB1B sample
 
   STATUS: more than complete (64% DB1B sample on 17 of 20 quarters).
@@ -59,7 +59,7 @@ Minimum
 
   STATUS: more than complete (64% DB1B sample on 2 of 20 quarters).
 
-Expected
+######Expected
 * Complete "Minimum" goals 
 
   STATUS: more than complete (see above).
@@ -68,7 +68,7 @@ Expected
 
   STATUS: Incomplete, but given the similarity of the VFE and CS steps, this is attainable soon.
 
-Stretch
+######Stretch
 * Complete "Expected" goals
 
   STATUS: Nearly complete, see above.  
@@ -83,4 +83,6 @@ Stretch
 
 During the eScience Fall 2014 Incubator, I have learned an extraordinary amount.  I wanted to highlight some of the skills I acquired through the program. 
 
-Skills acquired: 
+######Skills acquired
+
+* 
