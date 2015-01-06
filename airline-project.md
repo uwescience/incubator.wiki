@@ -11,11 +11,11 @@ For a final project report, please see below.
 * Run the VFE step completely on a 1% DB1B sample using an Amazon EC2 instance
 
 ####Expected
-* Complete Minimum goals
+* Complete "Minimum" goals
 * Run CS step on 1% DB1B sample using an Amazon EC2 instance
 
 ####Stretch
-* Complete Expected goals
+* Complete "Expected" goals
 * Run VFE and CS steps on larger than 1% samples
 * Visualize and interpret initial results 
 
