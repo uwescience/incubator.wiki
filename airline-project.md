@@ -6,13 +6,15 @@ For a recent update, please see our [blog](http://cmanzana2001.github.io/).
 For a final project report, please see below.
 
 #Project Goals
-###Minimum
+####Minimum
 * Complete the DA step on a 1% DB1B sample
 * Run the VFE step completely on a 1% DB1B sample on an Amazon EC2 instance
-###Expected
+
+####Expected
 * Complete Minimum goals
 * Run CS step on 1% DB1B sample on an Amazon EC2 instance
-###Stretch
+
+####Stretch
 * Complete Expected goals
 * Run VFE and CS steps on larger than 1% samples
 * Visualize and interpret initial results 
