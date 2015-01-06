@@ -8,11 +8,11 @@ For a final project report, please see below.
 #Project Goals
 ####Minimum
 * Complete the DA step on a 1% DB1B sample
-* Run the VFE step completely on a 1% DB1B sample on an Amazon EC2 instance
+* Run the VFE step completely on a 1% DB1B sample using an Amazon EC2 instance
 
 ####Expected
 * Complete Minimum goals
-* Run CS step on 1% DB1B sample on an Amazon EC2 instance
+* Run CS step on 1% DB1B sample using an Amazon EC2 instance
 
 ####Stretch
 * Complete Expected goals
