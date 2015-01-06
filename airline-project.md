@@ -85,4 +85,13 @@ During the eScience Fall 2014 Incubator, I have learned an extraordinary amount.
 
 ######Skills acquired
 
-* 
+* Using the terminal to access and run R scripts on Amazon AWS
+* Selecting appropriate EC2 instances on Amazon
+* Using htop function to observe RAM consumption
+* Coding and implementing sparse R packages to carry out large-scale statistical computations
+* Parallelizing computations using Python
+* Performing line-by-line averages across multiple csv's using Python
+
+One additional note.  I found the casual interactions with eScience Institute incubator participants and staff to be very helpful.  Learning about the daily developments of projects in other fields helped place my work into context and expand my understanding of the diversity of "big data" tasks.  Additionally, I found it helpful to passively absorb the interactions of others while physically working alongside other participants.
+
+Overall, I found the eScience Institute Fall 2014 Incubator program at UW to be extremely rewarding.  I am grateful to have participated in the program and look forward to continued interactions with eScience Institute collaborators in the future.  I am grateful for the extensive help of Andrew Whitaker not only during the Fall 2014 Incubator program but also during the months leading up to the Fall.  I am also grateful for the ongoing interactions with Bill Howe, Dan Halperin, Jake Vanderplas, Brittany Fiore-Silfvast, Anissa Tanweer, and the other participants of the Fall 2014 incubator program.  I would like to especially thank Bill Howe for taking an interest in my research and facilitating my collaboration with the eScience Institute beginning in December of 2013.
