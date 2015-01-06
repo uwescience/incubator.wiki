@@ -20,6 +20,6 @@ For a final project report, please see below.
 * Visualize and interpret initial results 
 
 ##Project Team
-* Project lead: Carlos A. Manzanares (carlos.a.manzanares@vanderbilt.edu), PhD Candidate, [Department of Economics, Vanderbilt University](http://as.vanderbilt.edu/econ/) (visiting PhD student, [Department of Economics, University of Washington](http://econ.washington.edu/)).
+* Project lead: [Carlos A. Manzanares](https://www.linkedin.com/pub/carlos-charlie-a-manzanares/0/b75/97a) (carlos.a.manzanares@vanderbilt.edu), PhD Candidate, [Department of Economics, Vanderbilt University](http://as.vanderbilt.edu/econ/) (visiting PhD student, [Department of Economics, University of Washington](http://econ.washington.edu/)).
 
 ##Final Report
