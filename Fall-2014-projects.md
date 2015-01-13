@@ -6,7 +6,7 @@
   - Carlos A. Manzanares (Economics), _Andrew Whitaker_ (eScience)
 * [Analysis of .gov web archive data](dotgov_data)
   - Emily Gade (Political science), _Andrew Whitaker_ (eScience)
-* [Innovation: Evidence from Patents](Innovation:-Evidence-from-Patents)
+* [Innovation: Evidence from Patents](Innovation---Evidence-from-Patents)
   - Matthew Denes (Finance and Business Economics), _Andrew Whitaker_ (eScience)
 * [Analysis of large-scale patterns in phytoplankton diversity](Patterns-in-phytoplankton-diversity)
   - Sophie Clayton (Oceanography), _Daniel Halperin_ (eScience)
